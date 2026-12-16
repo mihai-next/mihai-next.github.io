@@ -1,0 +1,13 @@
+.bara .lat{gap:10px}.bara ul{gap:0 1.15rem}.bara li a{font-size:1.2rem}.lang{border:1px solid #6fa9ae;border-radius:20px;padding:5px 12px;font-weight:600}.role{display:block;color:#78f3b4;letter-spacing:.13em;text-transform:uppercase;font-size:.95rem;margin-bottom:1rem}
+.intro{align-items:center}.intro img{margin:0 auto 3rem;box-shadow:0 0 0 10px #63e99e33,0 30px 45px #00102ca6}.intro .cv{background:white;color:#102643}.brand{float:right;width:56px;height:56px;object-fit:contain;margin:0 0 6px 12px}.b1,.b4,.b0{background:#112747;padding:5px;border-radius:8px}.b4{width:78px}
+.movie{display:grid;grid-template-columns:2fr 3fr;gap:2rem;align-items:center;padding:2rem;grid-column:1/-1;background:#e4eef6;color:#102643}.movie video{width:100%;aspect-ratio:16/9;border-radius:12px;background:#0b1f3f}.movie p{margin:12px 0 20px}.movie>*{min-width:0}
+@media(prefers-reduced-motion:no-preference){.intro img{animation:drift 8s ease-in-out infinite}.pro article{transition:box-shadow .3s}.pro article:hover{box-shadow:0 14px 36px #0a274320}.brand{transition:transform .35s}.brand:hover{transform:perspective(400px) rotateY(-16deg) scale(1.12)}}
+@keyframes drift{50%{transform:perspective(950px) rotateY(-5deg) translateY(-7px)}}
+@media(max-width:65rem){.bara{position:static}.bara nav{order:3;width:100%}.bara ul{justify-content:space-between;gap:4px 10px}.bara li a{font-size:1rem}html{scroll-padding-top:0}}
+@media(max-width:52rem){.intro img{grid-row:1;width:135px;margin:0 auto 22px}.intro{padding-top:2rem}.intro h1{font-size:clamp(2rem,8vw,3rem)}.intro p{font-size:1.05rem;margin-top:1rem}.movie{grid-template-columns:1fr;padding:1.3rem;gap:1rem}.bara li a{font-size:clamp(.8rem,3.55vw,1.05rem)}.bara ul{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.bara .nume{font-size:1.35rem}.role{font-size:.77rem}.brand{width:48px;height:48px}}
+.intro .butoane{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:29rem}
+.intro .buton{padding:.8rem .2rem;text-align:center;display:grid;place-items:center}
+.intro .cv,.intro .rosu{grid-row:1}
+.intro .rosu{background:#ce1827;color:white}
+.intro .rosu:hover{background:#ad1020}
+@media(max-width:410px){.intro .buton{font-size:.9rem}}
