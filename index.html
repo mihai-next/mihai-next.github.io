@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mihai Emil Laposi, tehnician IT în Timișoara</title>
+<meta name="description" content="Tehnician IT în Timișoara: suport, rețele, Windows Server și Active Directory. Licențiat în Informatică, cu 19 ani de experiență la CFR.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mihaiemil-l.github.io/">
+<meta property="og:title" content="Mihai Emil Laposi: IT, securitate și două canale de YouTube">
+<meta property="og:description" content="Laboratorul meu de securitate, proiectele IT și canalele Packet &amp; Shield și YAY &amp; VAI.">
+<meta property="og:image" content="https://mihaiemil-l.github.io/distribuie.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="ro_RO"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b1f3f'/><circle cx='16' cy='16' r='7' fill='%232fbf71'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+:root{--fond:#f1f4f8;--foaie:#fff;--text:#12203a;--stins:#2b3547;--linie:#cad4e1;--verde:#12764a;--semnal:#2fbf71;--noapte:#0b1f3f;--galben:#f5c542}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--fond);color:var(--text);font:400 1.0625rem/1.6 Barlow,"Segoe UI",sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--verde);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--galben);outline-offset:3px;border-radius:4px}
+.lat{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(2rem,4vw,2.75rem);line-height:1.1}
+h3{font-size:1.25rem;font-weight:600;line-height:1.3}
+
+/* antet + prezentare */
+.sus{color:#eef3fa}
+.bara{position:sticky;top:0;z-index:5;background:var(--noapte);color:#eef3fa}
+.bara .lat{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 2rem;padding-block:.9rem}
+.bara a{color:inherit;text-decoration:none}
+.nume{font-weight:600}
+.bara ul{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.bara li a{display:block;padding:.35rem 0;color:#b9c8de}
+.bara li a:hover{color:#fff}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:end;padding-top:clamp(2.5rem,7vw,5.5rem)}
+.intro>div{padding-bottom:clamp(2.5rem,7vw,5.5rem)}
+.intro h1{font-size:clamp(2.75rem,7vw,5rem);line-height:1}
+.intro p{margin-top:1.75rem;max-width:34rem;font-size:1.1875rem;color:#fff}
+.intro img{display:block;width:min(100%,21rem);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 1.75rem 3.5rem #030b1ab3;justify-self:end;align-self:center;margin:0 calc(-1*clamp(0px,(100vw - 72rem)/2,12rem)) 2.5rem 0}
+.butoane{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.buton{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;font-weight:600;text-decoration:none;background:var(--semnal);color:#06160f}
+.buton:hover{background:#4ad48a}
+.buton.doi{background:none;color:#eef3fa;box-shadow:inset 0 0 0 1.5px #8fa6c8}
+.buton.doi:hover{box-shadow:inset 0 0 0 1.5px #eef3fa}
+
+section{padding-block:clamp(3.5rem,8vw,6rem)}
+.sub{margin-top:.75rem;max-width:44rem;color:#05080f;font-size:1.1875rem;font-weight:500}
+
+/* competențe */
+.comp{margin-top:2.25rem;border-top:1px solid var(--linie)}
+.comp>div{display:grid;grid-template-columns:15rem 1fr;gap:.25rem 2rem;padding-block:1.1rem;border-bottom:1px solid var(--linie)}
+.comp dt{font-weight:600}
+.comp dd{color:var(--stins);max-width:42rem}
+
+/* linia cu stații */
+.linie{margin-top:3rem;position:relative}
+.linie li{position:relative;display:grid;grid-template-columns:8.5rem 1fr;gap:4.5rem;padding-bottom:2.75rem}
+.linie li:last-child{padding-bottom:0}
+.linie li::before{content:"";position:absolute;left:10.15rem;top:.9rem;bottom:-.9rem;width:1.2rem;
+ background:linear-gradient(var(--sina) 0 0) .2rem 0/3px 100% no-repeat,linear-gradient(var(--sina) 0 0) calc(100% - .2rem) 0/3px 100% no-repeat,repeating-linear-gradient(var(--trav) 0 4px,transparent 4px 14px)}
+.linie li{--sina:#7c8ca5;--trav:#c3cddb}
+.linie li.it{--sina:var(--verde);--trav:#a9d6bf}
+.linie li:last-child::before{display:none}
+.linie li::after{content:"";position:absolute;left:10rem;top:.1rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--fond);border:4px solid var(--sina)}
+.linie li.it::after{background:var(--semnal)}
+.ani{font:600 1.375rem/1.25 "Barlow Condensed","Arial Narrow",sans-serif;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.loc{color:var(--stins)}
+.linie p+p{margin-top:.5rem}
+.linie div p{max-width:40rem}
+
+/* proiecte */
+.pro{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.pro article{display:flex;flex-direction:column;background:var(--foaie);border-radius:.75rem;overflow:hidden}
+.pro img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--linie)}
+.txt{display:flex;flex-direction:column;gap:.7rem;padding:1.6rem;flex:1}
+.txt p{color:var(--stins);max-width:38rem}
+.txt .teh{font-size:.9375rem;color:var(--text)}
+.txt h3{font-size:1.5rem}
+.pro .lat2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.pro .simplu{grid-template-columns:1fr}
+.lat2 .txt{padding:clamp(1.6rem,3.5vw,2.5rem);justify-content:center}
+.viz{background:var(--noapte);color:#eef3fa;padding:clamp(1.6rem,3.5vw,2.5rem);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.viz table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.viz caption,.jurnal p{text-align:left;color:#b9c8de;margin-bottom:1rem}
+.viz th,.viz td{padding:.65rem 0;text-align:right;font-weight:400;border-bottom:1px solid #33496e}
+.viz tbody th{text-align:left}.viz tbody tr:last-child>*{border:0}
+.viz tbody td:last-child{color:#5fe09b;font-weight:600;font-size:1.25rem}
+.jurnal pre{margin:0;font:400 .875rem/1.8 Consolas,"Cascadia Mono",monospace;white-space:pre;overflow-x:auto}
+.canale{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.canale article{display:flex;flex-direction:column;border-radius:.75rem;overflow:hidden;background:var(--fond);box-shadow:0 6px 0 #c3d1e5,0 18px 28px #0b1f3f26}
+.ban{display:block;overflow:hidden}
+.ban img{display:block;width:100%;height:auto;aspect-ratio:3.3;object-fit:cover;transition:transform .35s ease-out}
+.ban:hover img{transform:scale(1.04)}
+.canale .butoane{margin-top:auto;padding-top:.6rem}
+.rosu{background:#d3121f;color:#fff}.rosu:hover{background:#ee2836}
+.tiktok{background:#000;color:#fff;box-shadow:-3px 0 0 #25f4ee,3px 0 0 #fe2c55}.tiktok:hover{background:#1c1c1c}
+.trailer{background:none;color:var(--text);box-shadow:inset 0 0 0 1.5px #8fa6c8}.trailer:hover{background:#fff}
+.pro .principal{grid-column:1/-1}
+.schema{background:radial-gradient(circle at 50% 40%,#1c3f7c,#0b1f3f 70%);padding:clamp(.75rem,2vw,1.75rem)}
+.schema svg{display:block;overflow:visible;width:100%;max-width:58rem;height:auto;margin:auto}
+.schema text{text-anchor:middle;fill:#fff;font-family:Barlow,"Segoe UI",sans-serif;paint-order:stroke;stroke:#0b1f3f;stroke-width:7px;stroke-linejoin:round}
+.schema .t{font-size:29px;font-weight:600}.schema .s{font-size:20px;fill:#dbe8fb}
+.gr{fill:none;stroke:#7fb0ff;stroke-opacity:.16;stroke-width:1.5}.car{fill:none;stroke:#0d4a29;stroke-opacity:.6;stroke-width:2.5}
+.fir,.curent{fill:none;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+.curent{stroke-width:5;stroke-dasharray:30 500;animation:curent 2.6s linear infinite}
+@keyframes curent{from{stroke-dashoffset:30}to{stroke-dashoffset:-400}}
+.led{animation:led 1.6s steps(2,jump-none) infinite}@keyframes led{to{opacity:.25}}
+.principal .txt{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem clamp(2rem,5vw,4rem);padding:clamp(1.6rem,3.5vw,2.5rem)}
+.principal .txt>div:first-child{display:grid;gap:.9rem;align-content:start}
+.principal h3{font-size:1.75rem;text-wrap:balance}
+.rezultate>p:first-child{color:var(--text);font-size:1.125rem}.rezultate>p b{font:700 2.25rem/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--verde);margin-right:.2rem}
+.rezultate ul{margin-block:1rem}
+.rezultate li{display:grid;grid-template-columns:1fr auto 4.2rem;gap:1rem;align-items:center;padding-block:.5rem;border-top:1px solid var(--linie)}
+.rezultate li b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.puncte{display:flex;gap:.3rem}.puncte i{width:.7rem;height:.7rem;border-radius:50%;background:var(--semnal)}.puncte .p{background:linear-gradient(90deg,var(--galben) 50%,var(--linie) 50%)}
+.rezultate .nota{font-size:.9375rem}
+.alb{background:var(--foaie)}
+@media (min-width:52.01rem){#proiecte{background:url(fundal-deschis.svg?v=5) top center/max(1600px,100%)}}
+#proiecte h2,#proiecte .sub{width:fit-content;background:var(--fond);box-shadow:0 0 14px 12px var(--fond)}
+#proiecte h2{position:relative}
+
+.studii{background:var(--foaie)}
+.studii .doua{display:grid;grid-template-columns:1fr 1.6fr;gap:2rem 4rem}
+.studii li{display:grid;grid-template-columns:6.5rem 1fr;gap:1.25rem;padding-block:.95rem;border-bottom:1px solid var(--linie)}
+.studii li:first-child{padding-top:0}
+.studii li span{color:var(--stins);font-variant-numeric:tabular-nums}
+
+.contact{color:#eef3fa}
+/* placa electronică 3D */
+.sus,.contact{position:relative;overflow:hidden;background:var(--noapte)}
+.sus>.lat,.contact>section{position:relative;z-index:1}
+.scena{position:absolute;inset:0;perspective:1500px;overflow:hidden;pointer-events:none}
+.scena::after{content:"";position:absolute;inset:0;background:radial-gradient(34rem 25rem at calc(50% - 18rem) 52%,#0b1f3fd9 45%,#0b1f3f00),linear-gradient(90deg,#0b1f3f59,#0b1f3f00 70%)}
+.intro>div,.contact .lat{text-shadow:0 0 12px #0b1f3f,0 0 4px #0b1f3f}.buton{text-shadow:none}
+/* titluri în relief 3D */
+.bara .nume,.bara li a{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:500;color:#fff;letter-spacing:.03em;text-shadow:0 1px 0 #3f66a6,0 2px 0 #3f66a6,0 5px 5px #030b1acc}
+.bara .nume{font-size:1.625rem}
+.bara li a{font-size:1.4375rem;transition:transform .15s ease-out,text-shadow .15s ease-out}
+.bara li a:hover{transform:translateY(-2px);text-shadow:0 1px 0 #2fbf71,0 2px 0 #2fbf71,0 3px 0 #2fbf71,0 8px 7px #030b1acc}
+.intro h1{color:#fff;letter-spacing:.01em;text-shadow:0 1px 0 #3f66a6,0 2px 0 #3f66a6,0 3px 0 #3f66a6,0 4px 0 #3f66a6,0 5px 0 #3f66a6,0 12px 14px #030b1acc}
+.contact h2{color:#fff;letter-spacing:.01em;text-shadow:0 1px 0 #3f66a6,0 2px 0 #3f66a6,0 3px 0 #3f66a6,0 12px 14px #030b1acc}
+main h2{text-shadow:0 1px 0 #a9bfdd,0 2px 0 #a9bfdd,0 3px 0 #a9bfdd,0 7px 8px #5c7fb04d}
+.placa{position:absolute;left:62%;top:50%;width:2400px;height:1800px;margin:-840px 0 0 -1180px;transform-style:preserve-3d;transform:rotateX(calc(52deg + var(--my,0)*1deg)) rotateZ(calc(-30deg + var(--mx,0)*1deg));transition:transform .5s ease-out}
+.placa i{position:absolute;inset:0;background:url(placa-jos.svg)}
+.placa i:nth-child(1){transform:translateZ(0)}.placa i:nth-child(2){transform:translateZ(3px)}.placa i:nth-child(3){transform:translateZ(6px)}.placa i:nth-child(4){transform:translateZ(9px)}
+.placa i:nth-child(5){transform:translateZ(12px);background-image:url(placa-sus.svg)}
+.cip{position:absolute;transform-style:preserve-3d}
+.cip b,.cip u{position:absolute;display:block}
+.cip b{inset:0;display:grid;place-items:center;transform:translateZ(var(--g));background:linear-gradient(135deg,#3a5f9e,#1d3b70);border:3px solid #fff;border-radius:6px;color:#fff;font:700 2.5rem "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.04em}
+.cip u{background:#14305f}
+.cip u:nth-child(1){left:0;top:100%;width:100%;height:var(--g);transform-origin:top;transform:rotateX(90deg)}
+.cip u:nth-child(2){left:0;top:0;width:var(--g);height:100%;transform-origin:left;transform:rotateY(-90deg);background:#0f264d}
+
+.contact p{margin-top:1rem;max-width:36rem;color:#d3deed;font-size:1.1875rem}
+
+@media (max-width:52rem){
+ .intro h1{text-shadow:0 1px 0 #3f66a6,0 2px 0 #3f66a6,0 3px 0 #3f66a6,0 12px 14px #030b1acc}
+ .principal .txt{grid-template-columns:minmax(0,1fr)}.schema{padding:1rem .75rem} .schema .t{font-size:42px;stroke-width:10px}.schema .s{display:none}
+ .canale{grid-template-columns:minmax(0,1fr)}
+ .placa{left:50%;scale:.62}.scena::after{background:#0b1f3fc4}.bara{position:static}.bara ul{gap:0 clamp(.4rem,2vw,1.25rem)}.bara li a{font-size:clamp(.8rem,3.8vw,1.125rem);letter-spacing:.01em;text-shadow:0 1px 0 #3f66a6,0 3px 3px #030b1acc}html{scroll-padding-top:0}
+ .intro{grid-template-columns:1fr;gap:0}.intro>div{padding-bottom:2.25rem}.intro img{width:min(70%,17rem);justify-self:center;margin:0 0 2.5rem}
+ .comp>div,.studii .doua{grid-template-columns:1fr}
+ .linie li{grid-template-columns:1fr;gap:.15rem;padding-left:2.75rem}
+ .linie li::before{left:.15rem}.linie li::after{left:0}.ani{text-align:left}
+ .pro,.pro .lat2{grid-template-columns:minmax(0,1fr)}
+ .studii li{grid-template-columns:1fr;gap:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.curent{display:none}.led{animation:none}}
+@media print{.bara ul,.butoane{display:none}.bara{position:static}section{padding-block:1.5rem}.linie li,.pro article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="bara"><div class="lat">
+ <a class="nume" href="#sus">Mihai Emil Laposi</a>
+ <nav aria-label="Meniu"><ul><li><a href="#youtube">YouTube</a></li><li><a href="#proiecte">Proiecte</a></li><li><a href="#competente">Competențe</a></li><li><a href="#experienta">Experiență</a></li><li><a href="#studii">Studii</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+
+<main>
+<div class="sus" id="sus"><div class="scena" aria-hidden="true"></div><div class="lat intro">
+ <div>
+  <h1>De la calea ferată la rețele de calculatoare</h1>
+  <p>Sunt tehnician IT în Timișoara. Am lucrat 19 ani la CFR, apoi într-o fabrică de electronice și într-o școală internațională. Repar calculatoare, întrețin rețele și explic soluția pe înțelesul oricui.</p>
+  <div class="butoane"><a class="buton" href="#proiecte">Vezi proiectele</a><a class="buton rosu" href="#youtube">Canalele mele</a><a class="buton doi" href="mailto:lme24pro@gmail.com">Scrie-mi un email</a></div>
+ </div>
+ <img src="mihai.jpg?v=3" width="760" height="760" alt="Mihai Emil Laposi, zâmbind, în cămașă albastră">
+</div></div>
+
+<section class="alb" id="youtube"><div class="lat">
+ <h2>Canalele mele de YouTube</h2>
+ <p class="sub">Unul te învață să fii în siguranță pe internet, celălalt te face să râzi.</p>
+ <div class="canale">
+  <article>
+   <a class="ban" href="https://www.youtube.com/channel/UCeM4W0ScfJbN2cj2f00wvBQ" tabindex="-1" aria-hidden="true"><img src="canal-packet-shield.jpg" width="2048" height="339" alt="Bannerul canalului Packet &amp; Shield"></a>
+   <div class="txt"><h3>Packet &amp; Shield</h3>
+    <p>Securitate IT pe înțelesul tuturor. Arăt pas cu pas cum îți protejezi Wi-Fi-ul, telefonul și conturile și cum recunoști o înșelătorie înainte să te coste.</p>
+    <div class="butoane"><a class="buton rosu" href="https://www.youtube.com/channel/UCeM4W0ScfJbN2cj2f00wvBQ?sub_confirmation=1">Abonează-te</a><a class="buton trailer" href="https://www.youtube.com/watch?v=8SI_NItLPB0">Vezi trailerul</a></div></div>
+  </article>
+  <article>
+   <a class="ban" href="https://www.youtube.com/channel/UCrUyM0cn3cGpa6bvvstglLg" tabindex="-1" aria-hidden="true"><img src="canal-yay-vai.jpg" width="2120" height="351" alt="Bannerul canalului YAY &amp; VAI, cu cei doi protagoniști"></a>
+   <div class="txt"><h3>YAY &amp; VAI</h3>
+    <p>Bancuri românești în desene animate. Doctorul YAY are mereu un plan serios, iar VAI i-l strică de fiecare dată cu o glumă. Scenele le animez prin cod.</p>
+    <div class="butoane"><a class="buton rosu" href="https://www.youtube.com/channel/UCrUyM0cn3cGpa6bvvstglLg?sub_confirmation=1">Abonează-te</a><a class="buton trailer" href="https://www.youtube.com/watch?v=g0DTDvWmA9U">Vezi trailerul</a></div></div>
+  </article>
+ </div>
+</div></section>
+
+<section id="proiecte"><div class="lat">
+ <h2>Proiecte</h2>
+ <p class="sub">Lucruri pe care le-am construit și testat eu. Lista crește: lucrez mereu la ceva nou.</p>
+ <div class="pro">
+
+  <!-- PROIECTUL PRINCIPAL: laboratorul de securitate -->
+  <article class="principal">
+   <div class="schema"><svg viewBox="50 40 908 560" role="img" aria-label="Laboratorul în 3D: atacatorul cu Kali, laptopul profesorului, serverul și internetul sunt legate prin firewall"><defs><filter id="bl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+<radialGradient id="gl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".45" stop-color="#3d8bea"/><stop offset="1" stop-color="#123a7c"/></radialGradient>
+<radialGradient id="lum"><stop offset="0" stop-color="#3f7fe0" stop-opacity=".55"/><stop offset="1" stop-color="#3f7fe0" stop-opacity="0"/></radialGradient>
+<linearGradient id="fw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35c97a"/><stop offset="1" stop-color="#1d8f50"/></linearGradient></defs><ellipse cx="500" cy="350" rx="490" ry="270" fill="url(#lum)"/><polygon points="69.6,323.7 584.0,579.1 584.0,551.4 69.6,296.0" fill="#0d2146" /><polygon points="938.4,403.1 584.0,579.1 584.0,551.4 938.4,375.4" fill="#081732" /><polygon points="424.0,120.0 938.4,375.4 584.0,551.4 69.6,296.0" fill="#173463" /><polyline points="481.2,148.4 126.8,324.3" class="gr"/><polyline points="538.3,176.8 183.9,352.7" class="gr"/><polyline points="595.5,205.1 241.1,381.1" class="gr"/><polyline points="652.6,233.5 298.3,409.5" class="gr"/><polyline points="709.8,261.9 355.4,437.9" class="gr"/><polyline points="766.9,290.3 412.6,466.2" class="gr"/><polyline points="824.1,318.7 469.7,494.6" class="gr"/><polyline points="881.2,347.0 526.9,523.0" class="gr"/><polyline points="366.8,148.4 881.2,403.8" class="gr"/><polyline points="309.7,176.8 824.1,432.2" class="gr"/><polyline points="252.5,205.1 766.9,460.6" class="gr"/><polyline points="195.4,233.5 709.8,488.9" class="gr"/><polyline points="138.2,261.9 652.6,517.3" class="gr"/><polyline points="81.1,290.3 595.5,545.7" class="gr"/><polygon points="424.0,120.0 938.4,375.4 584.0,551.4 69.6,296.0" fill="none" stroke="#7fb0ff" stroke-width="3" stroke-linejoin="round"/><polygon points="424.0,139.9 532.6,193.8 435.4,242.0 326.8,188.1" fill="#8fb8ff" fill-opacity=".2" stroke="#8fb8ff" stroke-width="3" stroke-linejoin="round"/><polygon points="781.2,317.2 898.4,375.4 795.5,426.5 678.3,368.3" fill="#b79bff" fill-opacity=".2" stroke="#b79bff" stroke-width="3" stroke-linejoin="round"/><polygon points="209.7,246.3 329.7,305.9 226.8,357.0 106.8,297.4" fill="#ff6b6b" fill-opacity=".2" stroke="#ff6b6b" stroke-width="3" stroke-linejoin="round"/><polygon points="561.2,420.8 681.2,480.4 578.3,531.5 458.3,471.9" fill="#59a5ff" fill-opacity=".2" stroke="#59a5ff" stroke-width="3" stroke-linejoin="round"/><polyline points="429.7,190.9 321.1,244.9 504.0,335.7" class="fir" stroke="#4668a3" transform="translate(0 5)"/><polyline points="429.7,190.9 321.1,244.9 504.0,335.7" class="fir" stroke="#fff"/><polyline points="429.7,190.9 321.1,244.9 504.0,335.7" class="curent" stroke="#7cc4ff" style="animation-delay:-0s"/><polyline points="784.1,366.9 612.6,281.8 504.0,335.7" class="fir" stroke="#4668a3" transform="translate(0 5)"/><polyline points="784.1,366.9 612.6,281.8 504.0,335.7" class="fir" stroke="#fff"/><polyline points="784.1,366.9 612.6,281.8 504.0,335.7" class="curent" stroke="#5fe09b" style="animation-delay:-0.7s"/><polyline points="218.2,301.6 395.4,389.6 504.0,335.7" class="fir" stroke="#4668a3" transform="translate(0 5)"/><polyline points="218.2,301.6 395.4,389.6 504.0,335.7" class="fir" stroke="#ffb3b3"/><polyline points="218.2,301.6 395.4,389.6 504.0,335.7" class="curent" stroke="#ff2f2f" style="animation-delay:-0.3s"/><polyline points="566.9,474.8 675.5,420.8 504.0,335.7" class="fir" stroke="#4668a3" transform="translate(0 5)"/><polyline points="566.9,474.8 675.5,420.8 504.0,335.7" class="fir" stroke="#fff"/><polyline points="566.9,474.8 675.5,420.8 504.0,335.7" class="curent" stroke="#5fe09b" style="animation-delay:-1.3s"/><polygon points="429.7,158.6 508.0,197.5 429.7,236.4 351.4,197.5" fill="#020815" opacity="0.45" filter="url(#bl)"/><polygon points="378.3,190.9 429.7,216.5 429.7,202.0 378.3,176.4" fill="#2c4676" /><polygon points="481.2,190.9 429.7,216.5 429.7,202.0 481.2,176.4" fill="#1d3159" /><polygon points="429.7,150.9 481.2,176.4 429.7,202.0 378.3,176.4" fill="#4c6fa8" /><circle cx="429.7" cy="117.0" r="52" fill="url(#gl)"/><g fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2.5"><ellipse cx="429.7" cy="117.0" rx="52" ry="17"/><ellipse cx="429.7" cy="117.0" rx="21" ry="52"/><circle cx="429.7" cy="117.0" r="52"/></g><polygon points="784.1,326.0 888.1,377.7 792.7,425.1 688.6,373.4" fill="#020815" opacity="0.45" filter="url(#bl)"/><polygon points="715.5,361.6 792.7,399.9 792.7,380.1 715.5,341.8" fill="#34528a" /><polygon points="861.2,365.9 792.7,399.9 792.7,380.1 861.2,346.1" fill="#1f3564" /><polygon points="784.1,307.8 861.2,346.1 792.7,380.1 715.5,341.8" fill="#42639c" /><g transform="matrix(0.5716 0.2838 0 0.6600 715.5 341.8)"><rect x="10" y="9" width="62" height="5" rx="2" fill="#0b1f3f"/><rect x="10" y="18" width="62" height="5" rx="2" fill="#0b1f3f"/><circle class="led" style="animation-delay:-0.00s" cx="96" cy="15" r="6" fill="#4dffa0"/><circle cx="116" cy="15" r="6" fill="#ffd34d"/></g><polygon points="715.5,337.9 792.7,376.2 792.7,356.4 715.5,318.1" fill="#34528a" /><polygon points="861.2,342.1 792.7,376.2 792.7,356.4 861.2,322.3" fill="#1f3564" /><polygon points="784.1,284.0 861.2,322.3 792.7,356.4 715.5,318.1" fill="#42639c" /><g transform="matrix(0.5716 0.2838 0 0.6600 715.5 318.1)"><rect x="10" y="9" width="62" height="5" rx="2" fill="#0b1f3f"/><rect x="10" y="18" width="62" height="5" rx="2" fill="#0b1f3f"/><circle class="led" style="animation-delay:-0.47s" cx="96" cy="15" r="6" fill="#4dffa0"/><circle cx="116" cy="15" r="6" fill="#ffd34d"/></g><polygon points="715.5,314.1 792.7,352.4 792.7,332.6 715.5,294.3" fill="#34528a" /><polygon points="861.2,318.4 792.7,352.4 792.7,332.6 861.2,298.6" fill="#1f3564" /><polygon points="784.1,260.2 861.2,298.6 792.7,332.6 715.5,294.3" fill="#42639c" /><g transform="matrix(0.5716 0.2838 0 0.6600 715.5 294.3)"><rect x="10" y="9" width="62" height="5" rx="2" fill="#0b1f3f"/><rect x="10" y="18" width="62" height="5" rx="2" fill="#0b1f3f"/><circle class="led" style="animation-delay:-0.94s" cx="96" cy="15" r="6" fill="#4dffa0"/><circle cx="116" cy="15" r="6" fill="#ffd34d"/></g><polygon points="715.5,290.3 792.7,328.7 792.7,308.9 715.5,270.5" fill="#34528a" /><polygon points="861.2,294.6 792.7,328.7 792.7,308.9 861.2,274.8" fill="#1f3564" /><polygon points="784.1,236.5 861.2,274.8 792.7,308.9 715.5,270.5" fill="#42639c" /><g transform="matrix(0.5716 0.2838 0 0.6600 715.5 270.5)"><rect x="10" y="9" width="62" height="5" rx="2" fill="#0b1f3f"/><rect x="10" y="18" width="62" height="5" rx="2" fill="#0b1f3f"/><circle class="led" style="animation-delay:-1.41s" cx="96" cy="15" r="6" fill="#4dffa0"/><circle cx="116" cy="15" r="6" fill="#ffd34d"/></g><polygon points="715.5,266.6 792.7,304.9 792.7,285.1 715.5,246.8" fill="#34528a" /><polygon points="861.2,270.8 792.7,304.9 792.7,285.1 861.2,251.0" fill="#1f3564" /><polygon points="784.1,212.7 861.2,251.0 792.7,285.1 715.5,246.8" fill="#8ea9d6" /><g transform="matrix(0.5716 0.2838 0 0.6600 715.5 246.8)"><rect x="10" y="9" width="62" height="5" rx="2" fill="#0b1f3f"/><rect x="10" y="18" width="62" height="5" rx="2" fill="#0b1f3f"/><circle class="led" style="animation-delay:-1.88s" cx="96" cy="15" r="6" fill="#4dffa0"/><circle cx="116" cy="15" r="6" fill="#ffd34d"/></g><polygon points="495.4,290.6 608.0,346.5 509.7,395.3 397.1,339.4" fill="#020815" opacity="0.6" filter="url(#bl)"/><polygon points="424.0,332.9 509.7,375.4 509.7,240.1 424.0,197.6" fill="url(#fw)" /><polygon points="581.2,339.9 509.7,375.4 509.7,240.1 581.2,204.6" fill="#146b3b" /><polygon points="495.4,162.1 581.2,204.6 509.7,240.1 424.0,197.6" fill="#7df0b0" /><polyline points="424.0,310.3 509.7,352.9 581.2,317.4" class="car"/><polyline points="424.0,287.8 509.7,330.3 581.2,294.8" class="car"/><polyline points="424.0,265.2 509.7,307.8 581.2,272.3" class="car"/><polyline points="424.0,242.7 509.7,285.2 581.2,249.7" class="car"/><polyline points="424.0,220.1 509.7,262.7 581.2,227.2" class="car"/><polyline points="466.9,354.1 466.9,331.6" class="car"/><polyline points="545.5,357.7 545.5,335.1" class="car"/><polyline points="445.4,320.9 445.4,298.4" class="car"/><polyline points="563.3,326.3 563.3,303.7" class="car"/><polyline points="488.3,342.2 488.3,319.7" class="car"/><polyline points="527.6,344.0 527.6,321.5" class="car"/><polyline points="466.9,309.0 466.9,286.5" class="car"/><polyline points="545.5,312.6 545.5,290.0" class="car"/><polyline points="445.4,275.8 445.4,253.3" class="car"/><polyline points="563.3,281.2 563.3,258.6" class="car"/><polyline points="488.3,297.1 488.3,274.6" class="car"/><polyline points="527.6,298.9 527.6,276.4" class="car"/><polyline points="466.9,263.9 466.9,241.4" class="car"/><polyline points="545.5,267.5 545.5,244.9" class="car"/><polyline points="445.4,230.7 445.4,208.2" class="car"/><polyline points="563.3,236.1 563.3,213.5" class="car"/><polyline points="488.3,252.0 488.3,229.5" class="car"/><polyline points="527.6,253.8 527.6,231.3" class="car"/><g transform="matrix(0.5716 0.2838 0 0.6600 424.0 197.6)"><path d="M75 38 118 54V100C118 130 99 150 75 162 51 150 32 130 32 100V54Z" fill="#fff" stroke="#0d4a29" stroke-width="7" stroke-linejoin="round"/><path d="M53 99 70 117 99 78" fill="none" stroke="#1d8f50" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g><polygon points="209.7,256.5 322.3,312.4 229.7,358.4 117.1,302.5" fill="#020815" opacity="0.45" filter="url(#bl)"/><polygon points="205.7,260.0 291.4,302.6 291.4,231.3 205.7,188.7" fill="#c3d0e8" /><polygon points="295.4,300.6 291.4,302.6 291.4,231.3 295.4,229.3" fill="#8fa3c8" /><polygon points="209.7,186.8 295.4,229.3 291.4,231.3 205.7,188.7" fill="#e8eefa" /><g transform="matrix(0.5716 0.2838 0 0.6600 205.7 188.7)"><rect x="7" y="7" width="136" height="92" rx="4" fill="#3b0710"/><rect x="18" y="20" width="44" height="7" rx="3" fill="#ff5b5b"/><rect x="18" y="35" width="70" height="7" rx="3" fill="#ff5b5b"/><rect x="30" y="50" width="52" height="7" rx="3" fill="#ff5b5b"/><rect x="18" y="65" width="34" height="7" rx="3" fill="#ff5b5b"/><path d="M112 62 130 92H94Z" fill="#ff3b3b"/><rect x="109.500" y="71" width="5" height="11" fill="#fff"/><rect x="109.500" y="84" width="5" height="4" fill="#fff"/></g><polygon points="143.9,296.0 229.7,338.5 229.7,332.6 143.9,290.0" fill="#9fb1d1" /><polygon points="291.4,307.9 229.7,338.5 229.7,332.6 291.4,301.9" fill="#7387ae" /><polygon points="205.7,259.4 291.4,301.9 229.7,332.6 143.9,290.0" fill="#dfe7f5" /><polygon points="205.7,267.9 274.3,301.9 245.7,316.1 177.1,282.1" fill="#4b5f86" /><polygon points="192.5,294.3 221.1,308.5 206.8,315.6 178.2,301.4" fill="#b4c2db" /><polygon points="558.3,429.6 670.9,485.5 578.3,531.5 465.7,475.6" fill="#020815" opacity="0.45" filter="url(#bl)"/><polygon points="554.3,433.1 640.0,475.7 640.0,404.4 554.3,361.9" fill="#c3d0e8" /><polygon points="644.1,473.7 640.0,475.7 640.0,404.4 644.1,402.4" fill="#8fa3c8" /><polygon points="558.3,359.9 644.1,402.4 640.0,404.4 554.3,361.9" fill="#e8eefa" /><g transform="matrix(0.5716 0.2838 0 0.6600 554.3 361.9)"><rect x="7" y="7" width="136" height="92" rx="4" fill="#0e3f86"/><rect x="18" y="20" width="44" height="7" rx="3" fill="#9cd0ff"/><rect x="18" y="35" width="70" height="7" rx="3" fill="#9cd0ff"/><rect x="30" y="50" width="52" height="7" rx="3" fill="#9cd0ff"/><rect x="18" y="65" width="34" height="7" rx="3" fill="#9cd0ff"/><circle cx="112" cy="74" r="15" fill="#2fbf71"/><path d="M104 74 110 81 121 67" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g><polygon points="492.6,469.1 578.3,511.6 578.3,505.7 492.6,463.1" fill="#9fb1d1" /><polygon points="640.0,481.0 578.3,511.6 578.3,505.7 640.0,475.1" fill="#7387ae" /><polygon points="554.3,432.5 640.0,475.1 578.3,505.7 492.6,463.1" fill="#dfe7f5" /><polygon points="554.3,441.0 622.9,475.1 594.3,489.2 525.7,455.2" fill="#4b5f86" /><polygon points="541.2,467.4 569.7,481.6 555.5,488.7 526.9,474.5" fill="#b4c2db" /><g transform="translate(302 99)"><text class="t">Internet</text><text class="s" y="25">simulat</text></g><g transform="translate(814 189)"><text class="t">Server</text><text class="s" y="25">RADIUS, jurnale</text></g><g transform="translate(654 146)"><text class="t">Firewall</text><text class="s" y="25">filtrează și detectează</text></g><g transform="translate(156 394)"><text class="t">Atacator</text><text class="s" y="25">Kali Linux</text></g><g transform="translate(637 567)"><text class="t">Profesor</text><text class="s" y="25">Ubuntu</text></g></svg></div>
+   <div class="txt"><div>
+     <h3>Laborator de securitate pentru rețeaua unei școli</h3>
+     <p>Proiectul la care am lucrat cel mai mult. Am construit pe calculatorul meu o rețea de școală în miniatură: patru mașini virtuale și cinci zone separate, pentru elevi, profesori, servere, oaspeți și administrare. Tot traficul dintre zone trece prin firewall.</p>
+     <p>Apoi am încercat să o sparg. Cu Kali Linux am jucat rolul atacatorului, din zona elevilor, din cea a oaspeților și din internet, și am verificat ce oprește firewall-ul și ce semnalează sistemul de detecție.</p>
+     <p class="teh">VMware, Ubuntu Server, Kali Linux, nftables, Suricata, FreeRADIUS, WireGuard, fail2ban</p></div>
+    <div class="rezultate"><p><b>23 din 24</b> de teste trecute</p><ul><li><span>Conectivitate</span><span class="puncte" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>4 din 4</b></li><li><span>Servicii de rețea</span><span class="puncte" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>4 din 4</b></li><li><span>Separarea zonelor</span><span class="puncte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>5 din 5</b></li><li><span>Autentificare RADIUS</span><span class="puncte" aria-hidden="true"><i></i><i></i><i></i></span><b>3 din 3</b></li><li><span>Detecția atacurilor</span><span class="puncte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>5 din 5</b></li><li><span>Administrare sigură</span><span class="puncte" aria-hidden="true"><i></i><i></i><i class=p></i></span><b>2 din 3</b></li></ul>
+     <p class="nota">Un test a trecut doar parțial: administrarea mergea și fără VPN. Am găsit cauza, iar corecția e stabilită.</p></div>
+   </div>
+  </article>
+
+  <!-- PROIECT LAT: text în stânga, tabel sau imagine în dreapta -->
+  <article class="lat2">
+   <div class="txt"><h3>Detectarea atacurilor cu AI</h3>
+    <p>O rețea neuronală care separă conexiunile normale de cele suspecte. Are un panou interactiv și un API. Este un prototip educațional, testat pe 22.544 de înregistrări.</p>
+    <p class="teh">Python, PyTorch, Streamlit, FastAPI</p>
+    <p><a href="https://github.com/MIHAIEMIL-l/packet-shield-ai-network-defender">Vezi codul pe GitHub</a></p></div>
+   <div class="viz"><table><caption>Ce s-a schimbat de la prima la a doua versiune</caption>
+    <thead><tr><td></td><th scope="col">V1</th><th scope="col">V2</th></tr></thead>
+    <tbody><tr><th scope="row">Acuratețe</th><td>78,81%</td><td>81,84%</td></tr>
+    <tr><th scope="row">Atacuri găsite</th><td>68,00%</td><td>70,44%</td></tr>
+    <tr><th scope="row">Alarme false</th><td>6,90%</td><td>3,11%</td></tr></tbody></table></div>
+  </article>
+
+  <!-- PROIECT CU IMAGINE: copiază un bloc <article> ca să adaugi altul -->
+  <article>
+   <img src="active-directory.jpg?v=2" width="1200" height="750" loading="lazy" alt="Schema domeniului firma.local: departamentul Contabilitate, utilizatorul Ana Popa, dosarul partajat Facturi și regula de blocare a ecranului, cu fereastra Server Manager în spate">
+   <div class="txt"><h3>Laborator Active Directory</h3>
+    <p>O firmă de test, făcută acasă pe un server virtual. Departamentul Contabilitate are utilizatorul lui, un grup cu acces la dosarul Facturi și o regulă care blochează ecranul după 10 minute.</p>
+    <p class="teh">Windows Server 2022, VirtualBox. În lucru</p></div>
+  </article>
+
+  <article>
+   <img src="casa-inteligenta.png" width="960" height="600" loading="lazy" alt="Trei plăci Arduino cu tastatură, afișaj LCD, senzori și motoare, conectate între ele în Tinkercad">
+   <div class="txt"><h3>Casă inteligentă</h3>
+    <p>Trei plăci Arduino care comunică între ele: alarmă cu PIN, senzori de mișcare, gaz și temperatură, afișaj LCD.</p>
+    <p class="teh">Arduino, simulare în Tinkercad</p></div>
+  </article>
+
+  <article class="lat2">
+   <div class="txt"><h3>Automatizări pentru IT</h3>
+    <p>Trei scripturi: inventarul calculatoarelor în Excel, alerte când cade un dispozitiv din rețea și backup zilnic, cu verificarea fiecărei arhive. Le-am făcut cu ajutorul AI și le-am testat eu.</p>
+    <p class="teh">PowerShell, Task Scheduler, Claude Code</p></div>
+   <div class="viz jurnal"><p>Din jurnalul de backup, 15 decembrie 2026</p>
+<pre>18:00:02  Foldere: 2 | Fișiere: 10
+18:00:02  Arhivă creată și verificată
+18:00:02  Șters versiune veche
+18:00:02  Backup reușit. Versiuni
+          păstrate: 14 din maximum 14</pre></div>
+  </article>
+
+  <article class="lat2 simplu">
+   <div class="txt"><h3>Rețea securizată pentru o școală</h3>
+    <p>Proiectul meu de diplomă: o rețea împărțită pe zone, cu Wi-Fi, firewall și acces controlat pentru fiecare dispozitiv.</p>
+    <p class="teh">VLAN, 802.1X, firewall, Wi-Fi 6. În lucru</p></div>
+  </article>
+
+ </div>
+</div></section>
+
+<section class="alb" id="competente"><div class="lat">
+ <h2>Cu ce te pot ajuta</h2>
+ <dl class="comp">
+  <div><dt>Suport și reparații</dt><dd>Diagnosticare, înlocuire de componente, mentenanță preventivă, imprimante de rețea și de coduri de bare.</dd></div>
+  <div><dt>Windows și Linux</dt><dd>Instalare, configurare și administrare: Windows, Windows Server, Linux, mașini virtuale VMware.</dd></div>
+  <div><dt>Rețele</dt><dd>Routere, switch-uri, LAN, VLAN, Wi-Fi și NAT, cu depanare și monitorizare.</dd></div>
+  <div><dt>Administrare și securitate</dt><dd>Active Directory, drepturi de acces, segmentarea rețelei, backup și restaurare.</dd></div>
+  <div><dt>Automatizare</dt><dd>Scripturi PowerShell și Task Scheduler pentru sarcinile care se repetă.</dd></div>
+ </dl>
+</div></section>
+
+<section class="drum" id="experienta"><div class="lat">
+ <h2>Drumul meu, stație cu stație</h2>
+ <p class="sub">Cu verde sunt posturile de IT. La CFR am avut alte meserii, dar din 2001 i-am ajutat pe colegi și cu calculatoarele.</p>
+ <ol class="linie">
+  <li class="it"><div class="ani">2024 – 2026</div><div><h3>Tehnician echipamente de calcul și rețele IT</h3><p class="loc">British School Timișoara</p><p>Primul om la care veneau profesorii când ceva nu mergea. Am administrat routerele și switch-urile și am avut în grijă tabletele elevilor, laptopurile, calculatoarele și imprimantele.</p></div></li>
+  <li class="it"><div class="ani">2021 – 2023</div><div><h3>Tehnician echipamente de calcul și rețele IT, pe schimb</h3><p class="loc">Kimball Electronics, Timișoara</p><p>Am răspuns, pe schimbul meu, de sute de calculatoare de pe linia de producție. Am întreținut rețeaua fabricii, cu Windows Server, Active Directory și Linux, și zeci de imprimante.</p></div></li>
+  <li class="it"><div class="ani">2019 – 2021</div><div><h3>Inginer sistem</h3><p class="loc">Electro Orizont SRL, Târgu Mureș</p><p>Am instalat și configurat sisteme Windows, am depanat calculatoare și rețele și am făcut lucrări de electronică.</p></div></li>
+  <li><div class="ani">2016 – 2019</div><div><h3>Tehnician SCB</h3><p class="loc">CFR, Secția CT3 Alba Iulia</p><p>Am întreținut instalații de semnalizare și centralizare feroviară, unde siguranța și rigoarea sunt obligatorii.</p></div></li>
+  <li class="it"><div class="ani">2014 – 2016</div><div><h3>Tehnician service IT</h3><p class="loc">Tipo Rex SRL, Alba Iulia</p><p>Am testat și implementat aplicații software și web, am oferit suport utilizatorilor și am întreținut rețeaua.</p></div></li>
+  <li><div class="ani">1998 – 2014</div><div><h3>Mecanic mașini grele și defectoscopist</h3><p class="loc">CFR, Secția L9 Alba Iulia</p><p>Am lucrat pe utilaje și am verificat calea ferată cu ultrasunete, după o specializare în Anglia.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="studii" id="studii"><div class="lat doua">
+ <div><h2>Studii</h2><p class="sub">Română: limbă maternă. Engleză: nivel mediu. Permis de conducere categoria B.</p></div>
+ <ul>
+  <li><span>În curs</span><div><h3>Inginerie IT, ultimul an</h3>Universitatea „Ioan Slavici”, Timișoara</div></li>
+  <li><span>2022 – 2023</span><div><h3>Mentorat în programare</h3>Wellcode, Cluj-Napoca</div></li>
+  <li><span>2017</span><div><h3>Tehnician sisteme de supraveghere video și control acces</h3>COR 352130</div></li>
+  <li><span>2009 – 2012</span><div><h3>Licență în Informatică</h3>Universitatea „Spiru Haret”</div></li>
+  <li><span>2007</span><div><h3>Defectoscopie ultrasonică</h3>R. Bance Company Ltd, Anglia, și CFR Brașov</div></li>
+  <li><span>2006 – 2009</span><div><h3>Analist programator, postliceal (media 9,66)</h3>Colegiul Economic, Alba Iulia</div></li>
+ </ul>
+</div></section>
+</main>
+
+<footer class="contact" id="contact"><div class="scena" aria-hidden="true"></div><section><div class="lat">
+ <h2>Hai să vorbim</h2>
+ <p>Caut un post stabil în IT, în Timișoara sau de acasă. Trimite-mi un email și îți răspund cu CV-ul complet.</p>
+ <p>Pentru bancuri animate, mă găsești și pe TikTok, unde mă urmăresc peste 125.000 de oameni.</p>
+ <div class="butoane"><a class="buton" href="mailto:lme24pro@gmail.com">lme24pro@gmail.com</a><a class="buton tiktok" href="https://www.tiktok.com/@mihai_yay">TikTok @mihai_yay</a><a class="buton doi" href="https://github.com/MIHAIEMIL-l">GitHub</a></div>
+</div></section></footer>
+<script>
+// Placa electronică 3D din fundal: cipurile sunt [x, y, lățime, înălțime, grosime, nume], în pixeli
+const CIPURI=[[1040,720,280,240,64,"CPU"],[1640,480,200,160,44,"LAN"],[1760,1000,240,200,52,"AD"],[520,360,200,160,44,"DNS"],[440,1000,240,200,52,"VLAN"],[1120,1360,200,160,44,"SSD"],[1160,200,160,160,40,"RAM"],[2040,680,160,160,40,"NAT"],[80,680,160,160,40,"API"],[1880,1440,200,160,44,"GPU"],[520,1480,160,160,40,"USB"],[2000,160,200,160,44,"WAN"]];
+document.querySelectorAll('.scena').forEach(s=>{
+  s.innerHTML='<div class="placa"><i></i><i></i><i></i><i></i><i></i>'+CIPURI.map(([x,y,w,h,g,n])=>`<div class="cip" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;--g:${g}px"><u></u><u></u><b>${n}</b></div>`).join('')+'</div>';
+});
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
+  addEventListener('pointermove',e=>{
+    const r=document.documentElement.style;
+    r.setProperty('--mx',((e.clientX/innerWidth-.5)*8).toFixed(2));
+    r.setProperty('--my',((.5-e.clientY/innerHeight)*6).toFixed(2));
+  },{passive:true});
+</script>
+</body>
+</html>
