@@ -114,3 +114,8 @@ section h2:before{content:'';display:block;width:46px;height:4px;background:#1cb
 .flux i+i{animation-delay:-1.6s}
 @keyframes flux{to{left:100%}}
 @media (prefers-reduced-motion:reduce){.flux i{animation:none;display:none}}
+
+/* aceeasi linie sub bannerul de sus */
+.sus>.flux{left:0;right:0;bottom:0;height:4px;z-index:3}
+.sus>.flux i{animation-duration:5s}
+.sus>.flux i+i{animation-delay:-2.5s}
