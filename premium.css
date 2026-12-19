@@ -126,3 +126,11 @@ section h2:before{content:'';display:block;width:46px;height:4px;background:#1cb
 #proiecte figure img,#proiecte .circ img,#proiecte video,#youtube img,#youtube video{box-sizing:border-box;border:3px solid transparent!important;background:linear-gradient(#0b1f3f,#0b1f3f) padding-box,conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#5be3b855) border-box!important;animation:luz 3.5s linear infinite}
 #proiecte .rama img{box-sizing:border-box;border:3px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#5be3b855) border-box!important;animation:luz 3.5s linear infinite}
 @media (prefers-reduced-motion:reduce){#proiecte figure img,#proiecte .circ img,#proiecte video,#youtube img,#youtube video,#proiecte .rama img{animation:none}}
+
+/* linie verde care circula in jurul butoanelor de sus */
+.sus .butoane .buton{position:relative}
+.sus .butoane .buton::after{content:"";position:absolute;inset:-4px;border-radius:14px;padding:2px;pointer-events:none;
+background:conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#5be3b855);
+-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+filter:drop-shadow(0 0 4px #5be3b8);animation:luz 3.5s linear infinite}
+@media (prefers-reduced-motion:reduce){.sus .butoane .buton::after{animation:none}}
