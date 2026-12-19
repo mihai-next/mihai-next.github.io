@@ -119,3 +119,10 @@ section h2:before{content:'';display:block;width:46px;height:4px;background:#1cb
 .sus>.flux{left:0;right:0;bottom:0;height:4px;z-index:3}
 .sus>.flux i{animation-duration:5s}
 .sus>.flux i+i{animation-delay:-2.5s}
+
+/* linie verde care circula in jurul pozelor si filmuletelor */
+@property --luz{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes luz{to{--luz:360deg}}
+#proiecte figure img,#proiecte .circ img,#proiecte video,#youtube img,#youtube video{box-sizing:border-box;border:3px solid transparent!important;background:linear-gradient(#0b1f3f,#0b1f3f) padding-box,conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#5be3b855) border-box!important;animation:luz 3.5s linear infinite}
+#proiecte .rama img{box-sizing:border-box;border:3px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#5be3b855) border-box!important;animation:luz 3.5s linear infinite}
+@media (prefers-reduced-motion:reduce){#proiecte figure img,#proiecte .circ img,#proiecte video,#youtube img,#youtube video,#proiecte .rama img{animation:none}}
