@@ -99,3 +99,4 @@ section h2:before{content:'';display:block;width:46px;height:4px;background:#1cb
 @media(max-width:52rem){.intro .orbit{top:min(37vw,215px)}.intro{padding-top:min(54vw,300px)}.intro .role{font-size:clamp(8px,2.25vw,11px);gap:5px}.intro .role:before{width:12px}.sus .cip:nth-of-type(7) b{font-size:4.7rem}}
 @media(min-width:52.01rem){.sus .placa{top:34%}.intro{min-height:clamp(530px,42vw,640px)}}
 @media(max-width:52rem){.sus .placa{top:min(16vw,105px);left:25%}.intro .orbit{top:min(42vw,230px)}}
+.rama{box-sizing:border-box;display:block;aspect-ratio:8/5;padding:16px;background:linear-gradient(145deg,#0b1f3f,#15445c)}.rama img{display:block;width:100%;height:100%;object-fit:contain;background:#fff;border:3px solid #5be3b8;border-radius:12px;box-shadow:0 10px 24px #0006}
