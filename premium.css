@@ -134,3 +134,8 @@ background:conic-gradient(from var(--luz),#5be3b855 0 55%,#5be3b8 82%,#fff 90%,#
 -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
 filter:drop-shadow(0 0 4px #5be3b8);animation:luz 3.5s linear infinite}
 @media (prefers-reduced-motion:reduce){.sus .butoane .buton::after{animation:none}}
+
+/* linie verde sub bara cu meniul */
+.bara>.flux{left:0;right:0;bottom:0;height:3px}
+.bara>.flux i{animation-duration:6s}
+.bara>.flux i+i{animation-delay:-3s}
