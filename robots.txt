@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mihai-next.github.io/sitemap.xml
+Sitemap: https://mihaitech.ro/sitemap.xml
