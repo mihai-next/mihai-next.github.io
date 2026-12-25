@@ -1,0 +1,70 @@
+/* varianta noua a primei pagini + pagina Articole */
+.intro .butoane{display:flex;flex-wrap:wrap;gap:16px;max-width:none}
+.intro .buton{padding:.95rem 1.5rem;font-size:1.08rem}
+.intro .doi{color:#fff}
+section:not(footer section){padding-block:clamp(2.75rem,5vw,4rem)}
+.cap2{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.25rem 2rem}
+.inch{background:#032879;color:#fff}.inch:hover{background:#0541c3}.dark .inch{background:#ffac40;color:#402400}
+.cat{display:flex;flex-wrap:wrap;gap:.6rem}
+.cat a,.cat button{font:600 1.02rem/1 Barlow,"Segoe UI",sans-serif;padding:.75rem 1.15rem;border-radius:10px;border:1.5px solid #d47800;color:inherit;background:none;text-decoration:none;cursor:pointer}
+.cat a:hover,.cat button:hover{background:#d4780026}.cat button[aria-pressed=true]{background:#ffac40;border-color:#ffac40;color:#402400}
+
+/* articole: unul mare si trei langa el */
+.ziar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2rem;margin-top:2rem}
+.ziar>div{display:grid;gap:1.1rem;align-content:space-between}
+.ac{color:inherit;text-decoration:none;display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:1.1rem;align-items:center}
+.ac img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.at{display:block}.at i{display:block;font:600 .98rem/1.2 Barlow,sans-serif;color:var(--verde);margin-bottom:.3rem}
+.at strong{display:block;font:700 1.4rem/1.16 "Barlow Condensed","Arial Narrow",sans-serif;text-wrap:balance}
+.at>span{display:block;margin-top:.6rem;color:var(--stins)}.at b{display:inline-block;margin-top:.8rem;color:var(--verde);text-decoration:underline;text-underline-offset:.25em}
+.ac:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em;text-decoration-color:#d47800}
+.mare{grid-template-columns:minmax(0,1fr);align-content:start}.mare img{border-radius:18px}.mare .at strong{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.08}
+.tot{margin-top:1.75rem;font-weight:600}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #f5c542;outline-offset:3px}
+
+/* proiecte: 6 cartonase egale */
+.pjs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2rem}
+.pj{display:flex;flex-direction:column;background:var(--foaie);border:1px solid var(--linie);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
+.pj:hover{border-color:#d47800;transform:translateY(-3px)}
+.pp{display:block;aspect-ratio:16/9;background:#032570;overflow:hidden}.pp img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.pj.casa .pp{background:#fff}.pj.casa .pp img{object-fit:contain}
+.pp svg{display:block;width:100%;height:100%;background:radial-gradient(circle at 50% 40%,#0649db,#032570 72%)}
+.pp text{text-anchor:middle;fill:#fff;font-family:Barlow,"Segoe UI",sans-serif;paint-order:stroke;stroke:#032570;stroke-width:7px;stroke-linejoin:round}.pp .t{font-size:32px;font-weight:600}.pp .s{display:none}
+.pt{display:flex;flex-direction:column;gap:.45rem;flex:1;padding:1.15rem 1.25rem 1.3rem}
+.pt strong{font:700 1.55rem/1.15 "Barlow Condensed","Arial Narrow",sans-serif}.pt span{color:var(--stins);line-height:1.5}.pt small{font-size:.95rem;font-weight:600}.pt b{margin-top:auto;padding-top:.4rem;color:var(--verde);text-decoration:underline;text-underline-offset:.25em}
+
+/* clipuri */
+.noapte{background:radial-gradient(ellipse at 85% 10%,#043aac,#021744 60%);color:#eef2fa}
+.cn{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:2rem;align-items:center;margin-top:2.25rem}.cn+.cn{padding-top:2.25rem;border-top:1px solid #ffffff24}
+#youtube .ci img{width:72px;height:72px;border:0!important;border-radius:50%;animation:none;background:none!important}
+.ci h3{font:700 1.7rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin-top:.7rem}.ci p{margin-top:.35rem;color:#d5dceb}
+.ci .butoane{margin-top:1rem;align-items:center;gap:.75rem 1rem}.ci .butoane a:not(.buton){color:#ffc77d;font-weight:600}.ci .buton{padding:.7rem 1.1rem}
+.cls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.cl{color:#fff;text-decoration:none}.cl>span{display:block;position:relative}
+#youtube .cl img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:0!important;border-radius:12px;animation:none}
+.cl>span:after{content:"";position:absolute;left:50%;top:50%;width:52px;height:38px;margin:-19px 0 0 -26px;border-radius:10px;background:linear-gradient(#fff,#fff) 54% 50%/14px 16px no-repeat,#d21b2a;background:#d21b2a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 50%/26px no-repeat;transition:transform .2s}
+.cl:hover>span:after{transform:scale(1.15)}.cl strong{display:block;margin-top:.6rem;line-height:1.35;font-weight:600}.cl:hover strong{text-decoration:underline;text-underline-offset:.2em}
+
+/* despre mine */
+.comp{margin-top:1.5rem}.comp>div{padding-block:.8rem}
+.linie{margin-top:2rem}.linie li{padding-bottom:1.9rem}
+.mai{margin-top:1.9rem}.mai summary{cursor:pointer;font-weight:600;color:var(--verde);padding:.6rem 0;text-decoration:underline;text-underline-offset:.25em}
+.retele>div{border-radius:18px}.retele h3{padding:.95rem 1rem;font-size:1.55rem}.retele svg{width:2rem;height:2rem}.retele a{padding:.5rem .7rem}
+
+/* pagina Articole */
+.cauta{display:block;margin-top:1.5rem;max-width:38rem}.cauta span{display:block;font-weight:600;margin-bottom:.45rem}
+.cauta input{width:100%;font:500 1.2rem/1.3 Barlow,"Segoe UI",sans-serif;padding:.95rem 1.1rem;border-radius:12px;border:2px solid #ffac3f;background:#fff;color:#03246d}.cauta input::placeholder{color:#516389}
+.cap .cat{margin-top:1.25rem}
+#nr{margin-top:2rem;font-weight:600}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 2rem;margin-block:1.25rem 3.5rem}.lista li[hidden]{display:none}
+.rand{grid-template-columns:minmax(0,1fr);align-content:start}.rand .at strong{font-size:1.7rem}
+
+@media(max-width:60rem){.pjs{grid-template-columns:repeat(2,minmax(0,1fr))}.ziar{grid-template-columns:minmax(0,1fr)}.cn{grid-template-columns:minmax(0,1fr);gap:1.25rem}}
+@media(max-width:52rem){.intro .buton{font-size:1rem;padding:.85rem 1rem}.intro .butoane{gap:14px}}
+@media(max-width:40rem){.pjs,.lista{grid-template-columns:minmax(0,1fr)}.ac:not(.mare,.rand){grid-template-columns:7.5rem minmax(0,1fr);gap:.9rem}.at strong{font-size:1.2rem}.cls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cls .cl:first-child{grid-column:1/-1}.intro .butoane{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.pj,.cl>span:after{transition:none}}
+@media(min-width:60.01rem){.ziar{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}.ziar>div{gap:0}.ziar>div .ac{grid-template-columns:13.5rem minmax(0,1fr);padding-block:1.1rem;border-bottom:1px solid var(--linie)}.ziar>div .ac:first-child{padding-top:0}.ziar>div .ac:last-child{border:0;padding-bottom:0}.ziar>div .at strong{font-size:1.5rem}}
+
+/* text gri-inchis, linkuri albastre, cupru pentru linii si butoane */
+:root:not(.dark){--stins:#434f68;--text:#0b1b40;--verde:#0b4fd0}
+.sus .intro .butoane .doi{background:#1557e6;border-color:#7fa8ff;color:#fff}.sus .intro .butoane .doi:hover{background:#2b6bff}

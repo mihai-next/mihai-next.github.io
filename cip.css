@@ -1,0 +1,13 @@
+
+.sus .placa{--rx:46deg;left:74%;top:47.5%;scale:.8;margin:-840px 0 0 -1180px;transform:rotateX(calc(var(--rx) + var(--my,0)*1deg)) rotateZ(calc(-30deg + var(--mx,0)*1deg))}
+.sus .scena{opacity:1}.sus .orbit{display:none}
+.sus .cip.mihai b{display:block;overflow:hidden;background:linear-gradient(135deg,#1f62f2,#0a3cb8);border:7px solid #ffb95e;border-radius:16px;box-shadow:0 0 60px #ffae4055;animation:cipm 5s ease-in-out infinite}
+@keyframes cipm{50%{box-shadow:0 0 110px #ffb95ecc}}
+.mihai em{position:absolute;left:16px;right:16px;top:16px;bottom:16px;overflow:hidden;border-radius:10px;border:3px solid #ffd9a0}
+.sus .mihai em img{position:absolute;left:50%;top:50%;width:640px;height:448px;max-width:none;margin:-224px 0 0 -320px;border:0;border-radius:0;box-shadow:none;animation:none;object-fit:cover;aspect-ratio:auto;transform:rotate(30deg) scaleY(1.44)}
+.sus .placa i{background-image:url(placa-mihai-jos.svg)}.sus .placa i:nth-child(5){background-image:url(placa-mihai.svg)}
+.sus .mihai u:nth-child(1){background:linear-gradient(#0d49d0,#0a3cb4)}.sus .mihai u:nth-child(2){background:linear-gradient(90deg,#0d49d0,#1259ee)}
+@media(min-width:52.01rem){.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744f5 38%,#021744c4 47%,transparent 57%)}}
+@media(min-width:52.01rem) and (max-width:85rem){.sus .placa{scale:.64;left:76%}}
+@media(max-width:52rem){.sus .placa{left:50%;top:172px;scale:.5}.sus .scena:after{background:linear-gradient(transparent 270px,#021744f2 350px)}.sus .intro{padding-top:335px;min-height:0}.sus .intro h1{width:100%;font-size:clamp(28px,8.4vw,44px)}.sus .intro .role{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.sus .cip.mihai b{animation:none}}
