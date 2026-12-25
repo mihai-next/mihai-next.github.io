@@ -164,9 +164,12 @@ filter:drop-shadow(0 0 4px #5be3b8);animation:luz 3.5s linear infinite}
 /* lista de articole din meniu, pe telefon */
 @media(max-width:52rem){.bara .yt[data-m]{position:static}.bara .yt[data-m] div{left:1.25rem;right:1.25rem;top:100%;transform:none}.bara .yt[data-m] div a{white-space:normal}}
 /* retelele de socializare */
-.retele{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.25rem;margin-top:1.5rem}
-.retele>div{border:1px solid var(--linie);border-radius:22px;padding:1.5rem}.retele h3{margin:0}.retele p{margin:.3rem 0 1.1rem}
-.retele ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
-.retele a{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.75rem 1rem;border-radius:12px;color:#fff;text-decoration:none;background:#0b1f3f}
-.retele a:hover{filter:brightness(1.18)}.retele a:focus-visible{outline:3px solid #f5c542;outline-offset:3px}.retele a span{overflow-wrap:anywhere;text-align:right}
-.retele .y{background:#c4141f}.retele .t{background:#111}.retele .i{background:#a02a78}.retele .l{background:#0a5cab}.retele .g{background:#30363d}
+.retele{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem;margin-top:1.5rem}
+.retele>div{grid-column:span 2;border:1px solid var(--linie);border-radius:22px;overflow:hidden}.retele>.r-linkedin,.retele>.r-github{grid-column:span 3}
+.retele h3{margin:0;padding:1.4rem 1rem;display:flex;align-items:center;justify-content:center;gap:.7rem;font-size:1.9rem;line-height:1;color:#fff}.retele svg{width:2.6rem;height:2.6rem;flex:none}
+.retele .r-youtube h3{background:#fff;color:#0f0f0f;border-bottom:1px solid #d6e2e8}.r-youtube svg{color:#f00}
+.retele .r-tiktok h3{background:#000}.retele .r-instagram h3{background:linear-gradient(45deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4)}
+.retele .r-linkedin h3{background:#0a66c2}.retele .r-github h3{background:#24292f}
+.retele ul{list-style:none;margin:0;padding:.6rem}.retele a{display:flex;align-items:center;gap:.9rem;padding:.7rem;border-radius:12px;color:inherit;text-decoration:none}
+.retele a:hover{background:#1cb8951f}.retele a:focus-visible{outline:3px solid #f5c542}.retele a img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}.retele a b{display:block}.retele a span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:60rem){.retele>div,.retele>.r-linkedin,.retele>.r-github{grid-column:span 3}}@media(max-width:40rem){.retele>div,.retele>.r-linkedin,.retele>.r-github{grid-column:1/-1}}
