@@ -95,4 +95,4 @@ dialog button{position:absolute;top:-6px;right:-6px;width:46px;height:46px;borde
 .yt div{position:absolute;top:calc(100% + .6rem);left:50%;transform:translateX(-50%);z-index:30;min-width:12rem;padding:.4rem;background:#0d2342;border:1px solid #5be3b888;border-radius:12px;box-shadow:0 14px 30px #0008;text-align:left}
 .bara .yt div a{display:block;padding:.65rem .9rem;border-radius:8px;color:#fff;font-size:1.08rem;white-space:nowrap}.bara .yt div a:hover{background:#5be3b82b;color:#fff}
 .bara .yt summary{color:#dce7f1}
-@media(max-width:44rem){.bara .yt{display:none}}
+@media(max-width:44rem){.bara .lat{flex-wrap:wrap}.bara .nume{flex:1 0 100%}.bara nav{width:100%;justify-content:space-between;gap:.9rem}.bara .yt.pr div{left:0;transform:none}html{scroll-padding-top:8rem}}
