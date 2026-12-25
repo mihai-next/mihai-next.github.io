@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mihaitech.ro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://mihaitech.ro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mihaitech.ro/en.html"/>
   </url>
   <url>
     <loc>https://mihaitech.ro/en.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://mihaitech.ro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mihaitech.ro/en.html"/>
+  </url>
+  <url>
+    <loc>https://mihaitech.ro/packet-shield.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
