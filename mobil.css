@@ -1,0 +1,56 @@
+/* aspectul pe telefon: incarcat ultimul, dupa cip.css */
+.meniu-btn{display:none}
+@media(max-width:52rem){
+/* antet pe un singur rand, cu buton de meniu */
+.bara.cu-meniu{position:sticky;top:0;z-index:20}
+.cu-meniu .lat{flex-wrap:nowrap;padding-block:.5rem}
+.cu-meniu .nume{white-space:nowrap;margin-right:auto}
+.cu-meniu .tools{flex:none}
+.cu-meniu #theme,.cu-meniu .lang,.cu-meniu .meniu-btn{height:44px}
+.cu-meniu #theme,.cu-meniu .meniu-btn{width:44px}
+.meniu-btn{display:grid;place-items:center;border:1px solid #ffac40;border-radius:10px;background:none;color:#ffac40;font:400 22px/1 sans-serif;padding:0;cursor:pointer}
+.cu-meniu nav{display:none;order:0;position:absolute;left:0;right:0;top:100%;width:auto;background:#021744;border-bottom:2px solid #ffac40;box-shadow:0 18px 30px #000a;padding:.25rem 1.25rem 1rem;max-height:calc(100vh - 62px);max-height:calc(100dvh - 62px);overflow-y:auto}
+.cu-meniu.deschis nav{display:block}
+.cu-meniu nav ul{display:block;text-align:left}
+.cu-meniu nav li{border-bottom:1px solid #ffffff1f}.cu-meniu nav li:last-child{border:0}
+.cu-meniu nav li>a,.cu-meniu nav .yt summary{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:0;font-size:1.25rem!important}
+.cu-meniu nav .yt summary::after{margin-right:.4rem}
+.cu-meniu nav .yt div,.cu-meniu nav .yt.pr div,.cu-meniu nav .yt[data-m] div{position:static;transform:none;min-width:0;padding:0 0 .6rem;background:none;border:0;box-shadow:none}
+.cu-meniu nav .yt div a{white-space:normal;padding:.65rem .9rem;font-size:1.1rem}
+html{scroll-padding-top:4.5rem}
+}
+@media(max-width:40rem){
+section:not(footer section){padding-block:2.25rem}
+.sub{font-size:1.06rem;margin-top:.5rem}
+/* categoriile incap pe un rand */
+.cap2 .cat{display:grid;grid-template-columns:repeat(4,auto);gap:.45rem;width:100%}
+.cap2 .cat a{padding:.85rem .2rem;text-align:center;font-size:1rem}
+.ziar{margin-top:1.25rem;gap:1.5rem}
+.tot a{display:inline-block;padding:.6rem 0}.tot{margin-top:1rem}
+/* proiecte: primul mare, restul randuri compacte */
+.pjs{gap:.8rem;margin-top:1.4rem}
+.pj:not(:first-child){display:grid;grid-template-columns:6.75rem minmax(0,1fr)}
+.pj:not(:first-child) .pp{aspect-ratio:auto;height:100%;position:relative}
+.pj:not(:first-child) .pp img{position:absolute;inset:0;object-position:left top}
+.pj.casa:not(:first-child) .pp img{object-fit:cover;object-position:center}
+.pj:not(:first-child) .pt{padding:.85rem 1rem;gap:.25rem}
+.pt strong{font-size:1.35rem}.pt span{font-size:1rem;line-height:1.4}.pt small{font-size:.9rem}
+.pj:not(:first-child) .pt b{padding-top:.2rem}
+/* clipuri: sigla langa nume, buton de redare mai mic pe pozele mici */
+.cn{margin-top:1.5rem}.cn+.cn{padding-top:1.5rem}
+.ci{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:.9rem}
+#youtube .ci img{width:60px;height:60px;grid-row:1/3}
+.ci h3{margin-top:0;align-self:end}.ci p{margin-top:.1rem}.ci .butoane{grid-column:1/-1}
+.ci .butoane a:not(.buton){padding:.6rem 0}
+.cls{gap:1rem .8rem}
+.cls .cl:not(:first-child)>span:after{width:34px;height:25px;margin:-12.5px 0 0 -17px;border-radius:7px;background-size:18px}
+/* retelele: carduri mai scunde, LinkedIn si GitHub alaturi */
+.retele{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.retele>.r-linkedin,.retele>.r-github{grid-column:span 1}
+.retele h3{padding:.6rem;font-size:1.25rem;gap:.5rem}.retele svg{width:1.5rem;height:1.5rem}
+.retele ul{padding:.3rem}.retele a{padding:.4rem .6rem;gap:.7rem;line-height:1.35}.retele a img{width:40px;height:40px}
+/* contact: butoane aliniate */
+.contact .butoane{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact .butoane .buton{text-align:center;padding-inline:.4rem}
+.contact .butoane .buton:first-child,.contact .butoane .buton:last-child:nth-child(even){grid-column:1/-1}
+}
