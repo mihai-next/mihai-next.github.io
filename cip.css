@@ -5,9 +5,19 @@
 @keyframes cipm{50%{box-shadow:0 0 110px #ffb95ecc}}
 .mihai em{position:absolute;left:16px;right:16px;top:16px;bottom:16px;overflow:hidden;border-radius:10px;border:3px solid #ffd9a0}
 .sus .mihai em img{position:absolute;left:50%;top:50%;width:640px;height:448px;max-width:none;margin:-224px 0 0 -320px;border:0;border-radius:0;box-shadow:none;animation:none;object-fit:cover;aspect-ratio:auto;transform:rotate(30deg) scaleY(1.44)}
-.sus .placa i{background-image:url(placa-mihai-jos.svg)}.sus .placa i:nth-child(5){background-image:url(placa-mihai.svg)}
+.placa i{background-image:url(placa-mihai-jos.svg?v=2)}.placa i:nth-child(5){background-image:url(placa-mihai.svg?v=2)}
 .sus .mihai u:nth-child(1){background:linear-gradient(#0d49d0,#0a3cb4)}.sus .mihai u:nth-child(2){background:linear-gradient(90deg,#0d49d0,#1259ee)}
 @media(min-width:52.01rem){.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744f5 38%,#021744c4 47%,transparent 57%)}}
 @media(min-width:52.01rem) and (max-width:85rem){.sus .placa{scale:.64;left:76%}}
 @media(max-width:52rem){.sus .placa{left:50%;top:172px;scale:.5}.sus .scena:after{background:linear-gradient(transparent 270px,#021744f2 350px)}.sus .intro{padding-top:335px;min-height:0}.sus .intro h1{width:100%;font-size:clamp(28px,8.4vw,44px)}.sus .intro .role{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.sus .cip.mihai b{animation:none}}
+/* toate cipurile la fel: rama albastra cu contur de cupru, traseele pe mijlocul laturilor */
+.cip:not(.mihai){transform:translateZ(calc(8px - var(--g)/2))}
+.cip:not(.mihai) b{background:linear-gradient(135deg,#0d3fae,#062a86);border:5px solid #ffb95e;border-radius:10px;box-shadow:inset 0 0 0 13px #1a5bea,inset 0 0 0 15px #ffd9a0}
+.cip u:nth-child(1){background:linear-gradient(#0d49d0,#0a3cb4)}.cip u:nth-child(2){background:linear-gradient(90deg,#0d49d0,#1259ee)}
+.cip:nth-of-type(8){top:640px!important}
+/* subsolul: aceeasi placa, cu procesorul CPU in locul pozei */
+.contact .cip:first-of-type{left:930px!important;top:600px!important;width:500px!important;height:480px!important;--g:64px!important}
+.contact .cip:first-of-type b{font-size:7.5rem;border-width:7px;border-radius:16px}
+@media(min-width:52.01rem){.contact .placa{--rx:46deg;left:82%;top:50%;scale:.62;transform:rotateX(calc(46deg + var(--my,0)*1deg)) rotateZ(calc(-30deg + var(--mx,0)*1deg))}.contact .scena:after{background:linear-gradient(90deg,#021744 0%,#021744f2 48%,#021744b0 58%,transparent 68%)}}
+@media(min-width:52.01rem){.contact .butoane{max-width:33rem}}.contact .butoane a[href*="github.com"]{background:#0a2f86}
