@@ -87,3 +87,12 @@ dialog button{position:absolute;top:-6px;right:-6px;width:46px;height:46px;borde
 @media(max-width:44rem){.bara nav a.opt{display:none}.bara .nume{font-size:1.1rem}.fisa,.trei-g{grid-template-columns:minmax(0,1fr)}.pasi .cu{grid-template-columns:minmax(0,1fr);gap:1rem}.pasi>li{grid-template-columns:minmax(0,1fr);gap:.8rem;padding:1.1rem}.schema{padding:.6rem}.schema .t{font-size:42px;stroke-width:10px}.schema .s{display:none}th,td{padding:.65rem .8rem}}
 @media(max-width:26rem){.alte ul{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* meniul YouTube cu cele doua canale */
+.yt{position:relative}.yt summary{cursor:pointer;list-style:none;white-space:nowrap}.yt summary::-webkit-details-marker{display:none}
+.yt summary::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.45em;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.18em) rotate(45deg)}.yt[open] summary::after{transform:translateY(.05em) rotate(225deg)}
+.yt summary:hover,.yt[open] summary{color:var(--semnal)}.yt summary:focus-visible{outline:3px solid #f5c542;outline-offset:3px;border-radius:4px}
+.yt div{position:absolute;top:calc(100% + .6rem);left:50%;transform:translateX(-50%);z-index:30;min-width:12rem;padding:.4rem;background:#0d2342;border:1px solid #5be3b888;border-radius:12px;box-shadow:0 14px 30px #0008;text-align:left}
+.bara .yt div a{display:block;padding:.65rem .9rem;border-radius:8px;color:#fff;font-size:1.08rem;white-space:nowrap}.bara .yt div a:hover{background:#5be3b82b;color:#fff}
+.bara .yt summary{color:#dce7f1}
+@media(max-width:44rem){.bara .yt{display:none}}

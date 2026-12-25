@@ -16,13 +16,13 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b1f3f'/><circle cx='16' cy='16' r='7' fill='%232fbf71'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="proiect.css?v=1">
+<link rel="stylesheet" href="proiect.css?v=2">
 <script>try{if(localStorage.getItem('mihai-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Conturi Active Directory din CSV, cu PowerShell", "description": "Două scripturi PowerShell pentru Active Directory: creează conturi dintr-un fișier CSV, cu OU, grup, parolă temporară și dosar personal.", "inLanguage": "ro", "url": "https://mihaitech.ro/conturi-active-directory-powershell.html", "image": "https://mihaitech.ro/proiect-conturi-active-directory-powershell.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Person", "name": "Mihai Emil Laposi", "url": "https://mihaitech.ro/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://mihaitech.ro/"}, {"@type": "ListItem", "position": 2, "name": "Angajat nou în 1 minut", "item": "https://mihaitech.ro/conturi-active-directory-powershell.html"}]}, {"@type": "VideoObject", "name": "Angajat nou în 1 minut: conturi Active Directory cu PowerShell", "description": "Două scripturi PowerShell pentru Active Directory: creează conturi dintr-un fișier CSV, cu OU, grup, parolă temporară și dosar personal.", "thumbnailUrl": "https://mihaitech.ro/proiect-conturi-active-directory-powershell.jpg", "contentUrl": "https://mihaitech.ro/angajat-nou.mp4", "uploadDate": "2026-12-19T12:00:00+02:00"}]}</script>
 </head>
 <body>
 <header class="bara"><div class="lat"><a class="nume" href="./"><span class="mark" aria-hidden="true">M</span>Mihai Emil Laposi</a>
-<nav aria-label="Meniu"><a href="./#proiecte">Proiecte</a><a class="opt" href="packet-shield.html">YouTube</a><a class="opt" href="./#contact">Contact</a><button id="theme" type="button" aria-label="Mod întunecat">☾</button></nav></div></header>
+<nav aria-label="Meniu"><a href="./#proiecte">Proiecte</a><details class="yt"><summary>YouTube</summary><div><a href="packet-shield.html" target="_blank">Packet &amp; Shield</a><a href="yay-vai.html" target="_blank">YAY &amp; VAI</a></div></details><a class="opt" href="./#contact">Contact</a><button id="theme" type="button" aria-label="Mod întunecat">☾</button></nav></div></header>
 <main>
 <div class="cap"><div class="lat">
 <p class="fir-p"><a href="./">Acasă</a> / <a href="./#angajat-nou">Proiecte</a> / Angajat nou în 1 minut</p>
@@ -59,6 +59,7 @@ Andrei;Lupu;IT;IT_Echipa</code></pre><ol class="pasi"><li><div class="cu"><div><
 <script>(function(){var r=document.documentElement,b=document.getElementById('theme');function s(){var d=r.classList.contains('dark');b.textContent=d?'☀':'☾';b.setAttribute('aria-pressed',d)}s();b.onclick=function(){r.classList.toggle('dark');s();try{localStorage.setItem('mihai-theme',r.classList.contains('dark')?'dark':'light')}catch(e){}};
 var d=document.getElementById('lb'),i=d.querySelector('img');if(d.showModal){document.querySelectorAll('a.mari').forEach(function(a){a.onclick=function(e){e.preventDefault();i.src=a.getAttribute('href');i.alt=a.querySelector('img').alt;d.showModal()}});d.onclick=function(e){if(e.target!==i)d.close()}}
 var l=[].slice.call(document.querySelectorAll('.cuprins a'));var o=new IntersectionObserver(function(x){x.forEach(function(e){if(e.isIntersecting)l.forEach(function(a){a.classList.toggle('aici',a.hash==='#'+e.target.id)})})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('.corp section').forEach(function(s){o.observe(s)})})()</script>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.yt[open]').forEach(function(d){if(!d.contains(e.target)||e.target.closest('a'))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.yt[open]').forEach(function(d){d.open=false;d.querySelector('summary').focus()})})</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a7086f48e074208b58fd63196275cd0"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
