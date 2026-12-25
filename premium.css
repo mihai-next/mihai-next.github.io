@@ -163,3 +163,10 @@ filter:drop-shadow(0 0 4px #5be3b8);animation:luz 3.5s linear infinite}
 .art span{display:block;margin-top:.5rem}.art b{display:inline-block;margin-top:.9rem;text-decoration:underline;text-underline-offset:.2em}
 /* lista de articole din meniu, pe telefon */
 @media(max-width:52rem){.bara .yt[data-m]{position:static}.bara .yt[data-m] div{left:1.25rem;right:1.25rem;top:100%;transform:none}.bara .yt[data-m] div a{white-space:normal}}
+/* retelele de socializare */
+.retele{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.25rem;margin-top:1.5rem}
+.retele>div{border:1px solid var(--linie);border-radius:22px;padding:1.5rem}.retele h3{margin:0}.retele p{margin:.3rem 0 1.1rem}
+.retele ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.retele a{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.75rem 1rem;border-radius:12px;color:#fff;text-decoration:none;background:#0b1f3f}
+.retele a:hover{filter:brightness(1.18)}.retele a:focus-visible{outline:3px solid #f5c542;outline-offset:3px}.retele a span{overflow-wrap:anywhere;text-align:right}
+.retele .y{background:#c4141f}.retele .t{background:#111}.retele .i{background:#a02a78}.retele .l{background:#0a5cab}.retele .g{background:#30363d}
