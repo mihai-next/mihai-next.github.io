@@ -54,3 +54,12 @@ section:not(footer section){padding-block:2.25rem}
 .contact .butoane .buton{text-align:center;padding-inline:.4rem}
 .contact .butoane .buton:first-child,.contact .butoane .buton:last-child:nth-child(even){grid-column:1/-1}
 }
+/* pe telefon placa 3D e o imagine fixa (scena 3D animata tremura pe ecran) */
+@media(max-width:52rem){
+.scena .placa{display:none}
+.sus .scena{perspective:none;background:url(erou-telefon.webp?v=1) 50% calc(172px - min(70.53vw,446px))/min(200vw,1266px) auto no-repeat}
+.contact .scena{perspective:none;background:url(subsol-telefon.webp?v=1) 50% 50%/828px 900px no-repeat}
+.flux i{animation:none!important;display:none}
+.sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
+.bara{backdrop-filter:none;background:#021744}
+}
