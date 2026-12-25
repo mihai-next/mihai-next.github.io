@@ -63,3 +63,14 @@ section:not(footer section){padding-block:2.25rem}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
 .bara{backdrop-filter:none;background:#021744}
 }
+/* telefon intors pe lat, tableta sau "Site pentru computer": tot imagine fixa */
+@media (min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){
+.scena .placa{display:none}
+.scena{perspective:none}
+.scena::before{content:"";position:absolute;background:center/100% 100% no-repeat}
+.sus .scena::before{left:76%;top:47.5%;width:1060px;height:819px;margin:-374px 0 0 -530px;background-image:url(erou-telefon.webp?v=1)}
+.contact .scena::before{left:82%;top:50%;width:828px;height:900px;margin:-450px 0 0 -414px;background-image:url(subsol-telefon.webp?v=1)}
+.flux i{animation:none!important;display:none}
+.sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
+.bara{backdrop-filter:none;background:#021744}
+}
