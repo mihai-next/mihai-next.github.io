@@ -1,10 +1,10 @@
 name: Publica articolul programat
 on:
   schedule:            # ora UTC; iarna, ora Romaniei = UTC + 2. Prima rulare publica, celelalte sunt de rezerva.
-    - cron: '2 7 28 12 *'
-    - cron: '32 7 28 12 *'
-    - cron: '12 9 28 12 *'
-    - cron: '42 12 28 12 *'
+    - cron: '2 7 28,29 12 *'
+    - cron: '32 7 28,29 12 *'
+    - cron: '12 9 28,29 12 *'
+    - cron: '42 12 28,29 12 *'
   workflow_dispatch:
     inputs:
       public:
@@ -24,6 +24,8 @@ jobs:
           ref: main
           fetch-depth: 0
       - run: python .github/articol.py
+        env:
+          TOATE: ${{ github.event_name == 'workflow_dispatch' && inputs.public != 'DA' && '1' || '' }}
       - name: Salveaza si publica
         env:
           GH_TOKEN: ${{ github.token }}
