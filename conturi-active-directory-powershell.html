@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="proiect.css?v=6">
 <script>try{if(localStorage.getItem('mihai-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Conturi Active Directory din CSV, cu PowerShell", "description": "Două scripturi PowerShell pentru Active Directory: creează conturi dintr-un fișier CSV, cu OU, grup, parolă temporară și dosar personal.", "inLanguage": "ro", "url": "https://mihaitech.ro/conturi-active-directory-powershell.html", "image": "https://mihaitech.ro/proiect-conturi-active-directory-powershell.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Person", "name": "Mihai Emil Laposi", "url": "https://mihaitech.ro/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://mihaitech.ro/"}, {"@type": "ListItem", "position": 2, "name": "Angajat nou în 1 minut", "item": "https://mihaitech.ro/conturi-active-directory-powershell.html"}]}, {"@type": "VideoObject", "name": "Angajat nou în 1 minut: conturi Active Directory cu PowerShell", "description": "Două scripturi PowerShell pentru Active Directory: creează conturi dintr-un fișier CSV, cu OU, grup, parolă temporară și dosar personal.", "thumbnailUrl": "https://mihaitech.ro/proiect-conturi-active-directory-powershell.jpg", "contentUrl": "https://mihaitech.ro/angajat-nou.mp4", "uploadDate": "2026-12-19T12:00:00+02:00"}]}</script>
+<link rel="stylesheet" href="comentarii.css?v=1"><script defer src="comentarii.js?v=1"></script>
 </head>
 <body>
 <header class="bara"><div class="lat"><a class="nume" href="./"><span class="mark" aria-hidden="true">M</span>Mihai Emil Laposi</a>
@@ -31,7 +32,7 @@
 <dl class="fisa"><div><dt>Tehnologii</dt><dd>PowerShell, modulul ActiveDirectory, icacls</dd></div><div><dt>Mediu</dt><dd>Windows Server 2022, domeniu de test</dd></div><div><dt>Stadiu</dt><dd>Funcțional, rulat în laborator</dd></div></dl>
 </div></div>
 <div class="lat corp">
-<nav class="cuprins" aria-label="Cuprins"><p>Pe pagină</p><a href="#film">Filmul</a><a href="#scop">Problema</a><a href="#angajare">Angajarea, pas cu pas</a><a href="#plecare">Plecarea, fără să ștergi nimic</a><a href="#rulare">Cum se rulează</a><a href="#lucru">Cum am lucrat</a></nav>
+<nav class="cuprins" aria-label="Cuprins"><p>Pe pagină</p><a href="#film">Filmul</a><a href="#scop">Problema</a><a href="#angajare">Angajarea, pas cu pas</a><a href="#plecare">Plecarea, fără să ștergi nimic</a><a href="#rulare">Cum se rulează</a><a href="#lucru">Cum am lucrat</a><a href="#comentarii">Comentarii</a></nav>
 <article>
 <section id="film"><h2>Filmul</h2><figure><video class="cadru" controls playsinline preload="none" poster="angajat-nou-poster.webp" width="1280" height="720" src="angajat-nou.mp4"></video><figcaption>Filmulețul arată ambele scripturi la lucru, cu sunet (1 minut).</figcaption></figure></section>
 <section id="scop"><h2>Problema</h2><p>La fiecare angajat nou se repetă aceiași pași: cont, departament, grup, parolă, dosar. Făcuți cu mâna, durează și se uită câte unul. La plecare e mai riscant: un cont rămas activ e o ușă deschisă.</p></section>
@@ -48,6 +49,13 @@ Andrei;Lupu;IT;IT_Echipa</code></pre><ol class="pasi"><li><div class="cu"><div><
 .\Plecare.ps1 -Cont maria.stan -Test
 .\Plecare.ps1 -Cont maria.stan</code></pre></section>
 <section id="lucru"><h2>Cum am lucrat</h2><p>Am scris scripturile cu ajutorul AI (Claude Code). Le-am rulat eu pe serverul meu de laborator, întâi în mod de test, apoi pe bune, și am verificat rezultatul în Active Directory. Numele din exemple sunt inventate.</p><p>Pe parcurs, copierea dintre calculatorul meu și server nu a mers mereu, așa că am trecut al doilea script printr-un dosar partajat doar pentru citire.</p></section>
+<!-- comentarii --><section id="comentarii" data-p="conturi-active-directory-powershell.html"><h2>Comentarii</h2>
+<form class="fi" novalidate><div class="camp"><label for="com-text">Scrie un comentariu</label><textarea id="com-text" name="text" maxlength="2000" required aria-describedby="er-com"></textarea><span class="er" id="er-com"></span></div>
+<div class="camp"><label for="com-nume">Numele tău <small>(opțional)</small></label><input id="com-nume" name="nume" autocomplete="given-name" maxlength="60"></div>
+<div class="capcana" aria-hidden="true"><label>Lasă necompletat<input type="checkbox" name="capcana" tabindex="-1" autocomplete="off"></label></div><div class="verif"></div>
+<button class="buton" type="submit" disabled>Trimite comentariul</button><p class="stare" role="status" aria-live="polite"></p>
+<p>Comentariul e public. Nu scrie date personale. <a href="confidentialitate.html">Confidențialitate</a></p></form>
+<p class="gol" hidden></p><ul class="com" aria-label="Comentarii"></ul><noscript><p>Comentariile au nevoie de JavaScript.</p></noscript></section><!-- /comentarii -->
 </article>
 </div>
 <div class="alte"><div class="lat"><h2>Alte proiecte</h2><ul><li><a href="laborator-active-directory.html"><img src="proiect-laborator-active-directory-mic.webp" width="600" height="315" loading="lazy" alt=""><span>Laborator Active Directory</span></a></li><li><a href="automatizari-powershell.html"><img src="proiect-automatizari-powershell-mic.webp" width="600" height="315" loading="lazy" alt=""><span>Automatizări IT cu PowerShell</span></a></li><li><a href="detectare-atacuri-ai.html"><img src="proiect-detectare-atacuri-ai-mic.webp" width="600" height="315" loading="lazy" alt=""><span>Detectarea atacurilor cu AI</span></a></li><li><a href="laborator-securitate-retea.html"><img src="proiect-laborator-securitate-retea-mic.webp" width="600" height="315" loading="lazy" alt=""><span>Laborator de securitate pentru o școală</span></a></li></ul></div></div>
