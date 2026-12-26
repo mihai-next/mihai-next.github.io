@@ -1,0 +1,33 @@
+/* en.html: varianta scurta pe telefon (vezi en-tel.js). Pe calculator nu schimba nimic. */
+.cap-pr,.gata-pr{display:none}
+@media(max-width:52rem){
+.pro.pliat{gap:.8rem}
+.pro.pliat>*{order:var(--o)}
+.pro.pliat>.ascuns{display:none!important}
+.cap-pr{display:grid;grid-template-columns:84px minmax(0,1fr) 20px;gap:.9rem;align-items:center;width:100%;padding:.75rem;border:1px solid var(--linie);border-radius:16px;background:#fff;color:#0b1f3f;text-align:left;font:400 1rem/1.4 Barlow,Arial,sans-serif;cursor:pointer}
+.cap-pr.deschis{border-color:#ee8700;box-shadow:0 0 0 1px #ee8700}
+.cap-pr:focus-visible,.gata-pr:focus-visible{outline:3px solid #1557e0;outline-offset:2px}
+.cap-pr .mic{display:grid;place-items:center;width:84px;height:84px;border-radius:10px;overflow:hidden;background:#0b3aa5;color:#fff;font-weight:600}
+.cap-pr .mic img{width:100%;height:100%;object-fit:cover;display:block;border:0;border-radius:0}
+.cap-pr strong{display:block;font:600 1.3rem/1.2 "Barlow Condensed","Arial Narrow",sans-serif;margin-bottom:.2rem}
+.cap-pr i{width:11px;height:11px;margin:auto;border:solid #b86800;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}
+.cap-pr.deschis i{transform:translateY(3px) rotate(225deg)}
+.gata-pr{display:block;min-height:48px;width:100%;border:1px solid #b86800;border-radius:10px;background:none;color:inherit;font:600 1.0625rem Barlow,Arial,sans-serif;cursor:pointer}
+html.dark .cap-pr{background:#0a2350;color:#eef2fa;border-color:#31508f}
+html.dark .cap-pr i{border-color:#ffac40}
+/* capturile din proiecte se trag cu degetul */
+.pro .trei-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;padding-bottom:.8rem;scrollbar-width:thin;scrollbar-color:#d47800 transparent}
+.pro .trei-g figure{flex:0 0 86%;scroll-snap-align:start;margin:0}
+}
+@media(max-width:40rem){
+/* canalele: fara banner, sigla langa nume */
+.canale{gap:1rem}
+.canale .ban{display:none}
+.canale .txt{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:.9rem;align-items:center;padding:1.1rem 1.1rem .4rem}
+.canale .txt .sigla{width:60px;height:60px;margin:0}
+.canale .txt h3{margin:0}
+.canale .txt p,.canale .txt .butoane{grid-column:1/-1}
+.canale .txt .butoane{margin-top:.8rem}
+.canale article>p{padding:.5rem 1.1rem 1.1rem!important}
+.canale article>p .buton{display:block;text-align:center;font-size:1rem;padding:.8rem .5rem}
+}
