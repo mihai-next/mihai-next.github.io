@@ -104,3 +104,14 @@ section:not(footer section){padding-block:2.25rem}
 .retele>.r-linkedin a img,.retele>.r-github a img{display:none}
 .retele>.r-linkedin a,.retele>.r-github a{justify-content:center;text-align:center}
 }
+/* == miscare telefon: imaginea bannerului se inclina (misca.js pune --tx si --ty) == */
+@media(max-width:52rem){
+.sus .scena{background:none;--sus:172px}
+.sus .scena::before{content:"";position:absolute;left:50%;top:var(--sus);width:min(200vw,1266px);height:min(154.6vw,978.6px);margin:calc(-1*min(70.53vw,446px)) 0 0 calc(-1*min(100vw,633px));background:url(erou-telefon.webp?v=1) 50%/100% 100% no-repeat}
+}
+@media(max-width:40rem){.sus .scena{--sus:150px}}
+@media(max-width:52rem),(pointer:coarse),(hover:none){
+.sus .scena::before{transform-origin:50% 45.6%;transform:perspective(900px) translate3d(calc(var(--tx,0)*18px),calc(var(--ty,0)*10px),0) rotateY(calc(var(--tx,0)*12deg)) rotateX(calc(var(--ty,0)*-9deg));will-change:transform}
+}
+.misca{position:absolute;right:12px;top:12px;z-index:3;min-height:44px;padding:.4rem .9rem;border:1px solid #ffac40;border-radius:99px;background:#021744e6;color:#fff;font:600 .95rem Barlow,sans-serif}
+/* == sfarsit miscare telefon == */
