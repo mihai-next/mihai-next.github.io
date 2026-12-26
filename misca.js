@@ -6,7 +6,7 @@ var sus=document.querySelector('.sus'),sc=sus&&sus.querySelector('.scena');if(!s
 var en=document.documentElement.lang==='en',D=window.DeviceOrientationEvent;
 var tx=0,ty=0,x=0,y=0,cadru=0,vazut=true,deget=false,baza=null,ultim=0,b=null;
 function lim(v){return Math.max(-1,Math.min(1,v))}
-function pas(){x+=(tx-x)*.12;y+=(ty-y)*.12;var gata=Math.abs(tx-x)+Math.abs(ty-y)<.004;if(gata){x=tx;y=ty}
+function pas(){x+=(tx-x)*.16;y+=(ty-y)*.16;var gata=Math.abs(tx-x)+Math.abs(ty-y)<.004;if(gata){x=tx;y=ty}
   sc.style.setProperty('--tx',x.toFixed(4));sc.style.setProperty('--ty',y.toFixed(4));cadru=gata||!vazut?0:requestAnimationFrame(pas)}
 function spre(a,c){tx=lim(a);ty=lim(c);if(!cadru&&vazut)cadru=requestAnimationFrame(pas)}
 function dif(a,c){return((a-c+540)%360+360)%360-180}
