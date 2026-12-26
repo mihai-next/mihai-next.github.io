@@ -1,0 +1,40 @@
+name: Publica articolul programat
+on:
+  schedule:            # ora UTC; iarna, ora Romaniei = UTC + 2. Prima rulare publica, celelalte sunt de rezerva.
+    - cron: '2 7 28 12 *'
+    - cron: '32 7 28 12 *'
+    - cron: '12 9 28 12 *'
+    - cron: '42 12 28 12 *'
+  workflow_dispatch:
+    inputs:
+      public:
+        description: 'Scrie DA ca sa publici acum; altfel e doar proba'
+        default: 'proba'
+permissions:
+  contents: write
+  pages: write
+concurrency: clipuri
+jobs:
+  articol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python .github/articol.py
+      - name: Salveaza si publica
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLIC: ${{ github.event_name == 'schedule' && 'DA' || inputs.public }}
+        run: |
+          if git diff --cached --quiet; then echo 'nimic de publicat'; exit 0; fi
+          git diff --cached --stat
+          if [ "$PUBLIC" != 'DA' ]; then echo 'DOAR PROBA, nu public'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Articol nou'
+          git pull --rebase
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
