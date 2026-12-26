@@ -14,7 +14,7 @@
 .fi textarea{min-height:6.5rem;resize:vertical}.fi input#com-nume{max-width:20rem}
 .fi :is(input,textarea,button):focus-visible{outline:3px solid #ee8700;outline-offset:2px}
 .fi [aria-invalid=true]{border-color:#c0202c!important;box-shadow:0 0 0 1px #c0202c}
-.fi .er{color:#b01722;font-size:1rem}html.dark .fi .er{color:#ffb9b9}.fi .er:empty,.fi .stare:empty,.fi .verif:empty{display:none}
+.fi .er{color:#b01722;font-size:1rem}html.dark .fi .er{color:#ffb9b9}.fi .er:empty,.fi .stare:empty{display:none}
 .fi button{justify-self:start;min-height:48px;border:0;font:600 1.0625rem Barlow,Arial,sans-serif;cursor:pointer}.fi button:disabled{opacity:.6}
 .fi p{margin:0!important;font-size:1rem}
 .fi .stare{padding:.8rem 1rem;border-radius:8px;color:#fff}.fi .stare.bine{background:#0d6b48}.fi .stare.rau{background:#96202a}.fi .stare.info{background:#1b469f}
