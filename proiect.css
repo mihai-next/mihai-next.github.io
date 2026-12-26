@@ -137,3 +137,7 @@ html{scroll-padding-top:4.75rem}
 .alte ul{grid-template-columns:1fr 1fr;gap:.8rem}.alte span{padding:.7rem .75rem .85rem;font-size:1rem}
 .jos .butoane{display:grid;grid-template-columns:1fr 1fr}.jos .butoane .buton{text-align:center}.jos .butoane .buton:first-child{grid-column:1/-1}
 }
+/* == contact portocaliu == */
+.bara a[href$="#contact"]{background:#ffac40!important;color:#402400!important;padding:.4rem 1rem!important;border-radius:.5rem;font-weight:600;text-decoration:none!important;text-shadow:none!important}
+.bara a[href$="#contact"]:hover{background:#ffc77e!important}
+/* == sfarsit contact portocaliu == */

@@ -115,3 +115,7 @@ section:not(footer section){padding-block:2.25rem}
 }
 .misca{position:absolute;right:12px;top:12px;z-index:3;min-height:44px;padding:.4rem .9rem;border:1px solid #ffac40;border-radius:99px;background:#021744e6;color:#fff;font:600 .95rem Barlow,sans-serif}
 /* == sfarsit miscare telefon == */
+/* == contact portocaliu == */
+.bara a[href$="#contact"]{background:#ffac40!important;color:#402400!important;padding:.4rem 1rem!important;border-radius:.5rem;font-weight:600;text-decoration:none!important;text-shadow:none!important}
+.bara a[href$="#contact"]:hover{background:#ffc77e!important}
+/* == sfarsit contact portocaliu == */
