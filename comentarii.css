@@ -1,0 +1,22 @@
+/* Comentarii, sub fiecare articol si proiect */
+.com{display:grid;gap:1rem;margin-top:1.5rem;max-width:44rem}.com:empty{display:none}
+.com>li{background:var(--foaie);border:1px solid var(--linie);border-radius:16px;padding:1.1rem 1.3rem;min-width:0}
+.com .cine{display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:center}.com b{font-weight:600;overflow-wrap:anywhere}
+.com time{font-size:.95rem;opacity:.8}
+.com .ce{margin-top:.35rem!important;white-space:pre-line;overflow-wrap:anywhere}
+.com .rasp{margin-top:1rem;padding:.9rem 1.1rem;border-left:4px solid #d47800;background:var(--fond);border-radius:0 12px 12px 0}
+.com .rasp img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.com .aut{font-size:.85rem;font-weight:600;background:#ffac40;color:#402400;border-radius:20px;padding:0 .6rem}
+.gol{margin-top:1.25rem!important}
+.fi{position:relative;display:grid;gap:1rem;padding:1.3rem;background:var(--foaie);border:1px solid var(--linie);border-radius:16px;max-width:44rem}
+.fi .camp{display:grid;gap:.3rem}.fi label{font-weight:600}.fi label small{font-weight:400;font-size:.93rem}
+.fi input:not([type=checkbox]),.fi textarea{width:100%;min-height:48px;padding:.65rem .8rem;border:1px solid #7288b5;border-radius:8px;background:#fff;color:#0b1f3f;font:400 1.0625rem/1.45 Barlow,Arial,sans-serif}
+.fi textarea{min-height:6.5rem;resize:vertical}.fi input#com-nume{max-width:20rem}
+.fi :is(input,textarea,button):focus-visible{outline:3px solid #ee8700;outline-offset:2px}
+.fi [aria-invalid=true]{border-color:#c0202c!important;box-shadow:0 0 0 1px #c0202c}
+.fi .er{color:#b01722;font-size:1rem}html.dark .fi .er{color:#ffb9b9}.fi .er:empty,.fi .stare:empty,.fi .verif:empty{display:none}
+.fi button{justify-self:start;min-height:48px;border:0;font:600 1.0625rem Barlow,Arial,sans-serif;cursor:pointer}.fi button:disabled{opacity:.6}
+.fi p{margin:0!important;font-size:1rem}
+.fi .stare{padding:.8rem 1rem;border-radius:8px;color:#fff}.fi .stare.bine{background:#0d6b48}.fi .stare.rau{background:#96202a}.fi .stare.info{background:#1b469f}
+.fi .capcana{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media(max-width:44rem){.fi button{width:100%}.fi input#com-nume{max-width:none}.com>li,.fi{padding:1.1rem}}
