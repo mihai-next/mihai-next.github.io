@@ -35,14 +35,12 @@ function stare(fel,x){st.className='stare '+fel;st.textContent=x}
 function incarca(){autor();return fetch(url+'?p='+encodeURIComponent(p)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   lista.replaceChildren.apply(lista,d.comentarii.map(unul));gol.hidden=d.comentarii.length>0;gol.textContent='Fii primul care lasă un comentariu.'
 }).catch(function(){gol.hidden=false;gol.textContent='Comentariile nu se pot încărca acum. Încearcă mai târziu.'})}
-var nm=f.elements.nume,ern=document.getElementById('er-com-nume');
 function bun(){var ok=t.value.trim().length>=2;t.setAttribute('aria-invalid',!ok);er.textContent=ok?'':'Scrie un comentariu.';return ok}
-function bunN(){var v=nm.value.trim(),ok=(v.match(/\p{L}/gu)||[]).length>=2&&!/^vizitator$/i.test(v);nm.setAttribute('aria-invalid',!ok);ern.textContent=ok?'':'Scrie-ți numele sau prenumele.';return ok}
-t.addEventListener('input',function(){if(t.getAttribute('aria-invalid')==='true')bun()});nm.addEventListener('input',function(){if(nm.getAttribute('aria-invalid')==='true')bunN()});
-var RAU={prea_multe:'Ai trimis prea multe comentarii. Încearcă peste 10 minute.',nume:'Scrie-ți numele sau prenumele.',dublura:'Ai trimis deja acest comentariu.'};
-f.addEventListener('submit',function(e){e.preventDefault();stare('','');var a=bun(),z=bunN();if(!a||!z){(a?nm:t).focus();return}
+t.addEventListener('input',function(){if(t.getAttribute('aria-invalid')==='true')bun()});
+var RAU={prea_multe:'Ai trimis prea multe comentarii. Încearcă peste 10 minute.',dublura:'Ai trimis deja acest comentariu.'};
+f.addEventListener('submit',function(e){e.preventDefault();stare('','');if(!bun()){t.focus();return}
   b.disabled=true;var c=new AbortController(),ceas=setTimeout(function(){c.abort()},20000);
-  fetch(url,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:p,nume:nm.value,text:t.value,capcana:f.elements.capcana.checked})})
+  fetch(url,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify({p:p,nume:f.elements.nume.value,text:t.value,capcana:f.elements.capcana.checked})})
   .then(function(r){return r.json().then(function(d){if(!r.ok)throw d;return d})})
   .then(function(d){t.value='';if(d.comentariu){lista.prepend(unul(d.comentariu));gol.hidden=true;stare('bine','Mulțumesc! Comentariul tău e pe pagină.')}else stare('info','Mulțumesc! Comentariul apare după ce îl verific.')})
   .catch(function(d){stare('rau',d&&RAU[d.eroare]||'Comentariul nu a putut fi trimis. Încearcă din nou.')})
