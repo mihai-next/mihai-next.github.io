@@ -74,3 +74,33 @@ section:not(footer section){padding-block:2.25rem}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
 .bara{backdrop-filter:none;background:#021744}
 }
+
+/* ===== 26 dec 2026: pagina mai scurta si mai aerisita pe telefon ===== */
+@media(max-width:40rem){
+/* sus: titlu curat, fara relief, butoane fara contur dublu */
+.sus .intro{padding-top:300px;padding-bottom:1.75rem}
+.sus .scena{background-position:50% calc(150px - min(70.53vw,446px))}
+.sus .scena:after{background:linear-gradient(transparent 230px,#021744f2 315px)}
+.sus .intro h1,.sus .intro h1 em{text-shadow:none;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:0}
+.sus .intro h1{font-size:clamp(2.1rem,10.4vw,3rem);line-height:1.04}
+.sus .intro h1 em{font-size:1em}
+.sus .intro p{margin-top:.8rem;line-height:1.5}
+.sus .intro .butoane{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:1.2rem}
+.sus .intro .butoane .buton{display:grid;place-items:center;text-align:center;padding:.8rem .4rem;min-height:50px;font-size:1.02rem;box-shadow:none}
+.sus .butoane .buton::after{display:none}
+.sus .intro .lung{display:none}
+/* proiecte: se trag cu degetul, cu poza intreaga */
+.pjs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin:1.2rem -1.25rem 0;padding:0 1.25rem .9rem;scroll-padding-inline:1.25rem;scrollbar-width:thin;scrollbar-color:#d47800 transparent}
+.pj,.pj:not(:first-child){display:flex;flex:0 0 82%;scroll-snap-align:start}
+.pj:hover{transform:none}
+.pj:not(:first-child) .pp{height:auto;aspect-ratio:16/9;flex:none}
+.pj:not(:first-child) .pp img{position:static}
+.pj.casa:not(:first-child) .pp img{object-fit:contain}
+.pj .pt,.pj:not(:first-child) .pt{padding:1rem 1.1rem 1.15rem;gap:.35rem}
+.pj:not(:first-child) .pt b{padding-top:.5rem}
+/* sigle: fond alb, ca sa se vada si cele inchise la culoare */
+.studii .b0{background:#fff;border:1px solid var(--linie)}
+/* LinkedIn si GitHub: fara poza, numele incape */
+.retele>.r-linkedin a img,.retele>.r-github a img{display:none}
+.retele>.r-linkedin a,.retele>.r-github a{justify-content:center;text-align:center}
+}
