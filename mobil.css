@@ -118,4 +118,6 @@ section:not(footer section){padding-block:2.25rem}
 /* == contact portocaliu == */
 .bara a[href$="#contact"]{background:#ffac40!important;color:#402400!important;padding:.4rem 1rem!important;border-radius:.5rem;font-weight:600;text-decoration:none!important;text-shadow:none!important}
 .bara a[href$="#contact"]:hover{background:#ffc77e!important}
+a.lang{background:#ffac40!important;border-color:#ffac40!important;color:#402400!important;text-shadow:none!important}
+a.lang:hover{background:#ffc77e!important}
 /* == sfarsit contact portocaliu == */
