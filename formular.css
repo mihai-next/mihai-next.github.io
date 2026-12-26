@@ -1,0 +1,22 @@
+/* Formularul de contact (index.html, en.html) */
+.contact .doua-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2rem 4rem;align-items:start}
+.contact .fc{display:grid;gap:1rem;padding:1.6rem;border-radius:14px;background:#021c56;border:1px solid #4a78d6;box-shadow:0 18px 40px #010f2c80;text-shadow:none}
+.fc h3{margin:0;color:#fff;font-size:1.6rem}
+.fc .rand{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fc .camp{display:grid;gap:.35rem;align-content:start}
+.fc label{color:#eef2fa;font-weight:600;font-size:1.0625rem}
+.fc input,.fc textarea{box-sizing:border-box;width:100%;min-height:48px;padding:.7rem .85rem;border:1px solid #6d8fd6;border-radius:8px;background:#fff;color:#0b1f3f;font:400 1.0625rem/1.45 Barlow,Arial,sans-serif}
+.fc textarea{min-height:9rem;resize:vertical}
+.fc :is(input,textarea,button,a):focus-visible{outline:3px solid #ffb454;outline-offset:2px}
+.fc [aria-invalid=true]{border-color:#ff8d8d;box-shadow:0 0 0 2px #ff8d8d}
+.fc .er{color:#ffb9b9;font-size:1rem}.fc .er:empty{display:none}
+.fc button{justify-self:start;min-height:48px;border:0;cursor:pointer;font-family:inherit;font-size:1.125rem}
+.fc button:disabled{opacity:.6;cursor:default}
+.contact .fc p{margin:0;max-width:none;font-size:1rem}
+.fc p a{color:#ffc27a;text-decoration:underline}
+.contact .fc .stare{padding:.8rem 1rem;border-radius:8px;font-size:1.0625rem;color:#fff}
+.fc .stare:empty{display:none}
+.fc .stare.bine{background:#0d6b48}.fc .stare.rau{background:#96202a}.fc .stare.info{background:#1b469f}
+.fc .capcana{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:52rem){.contact .doua-c{grid-template-columns:minmax(0,1fr)}.contact .fc{padding:1.15rem}.fc button{width:100%;justify-self:stretch}}
+@media (max-width:30rem){.fc .rand{grid-template-columns:minmax(0,1fr)}}
