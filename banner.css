@@ -1,0 +1,11 @@
+/* Bannerul pe calculator: aceeasi margine din stanga ca restul paginii si acelasi font ca titlurile. Telefonul ramane la mobil.css */
+@media(min-width:40.01rem){
+.sus .intro h1,.sus .intro h1 em{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:-.005em;text-shadow:none}
+}
+@media(min-width:52.01rem){
+.sus .intro{width:min(68rem,100% - 2.5rem);max-width:none;grid-template-columns:minmax(0,33rem) 1fr}
+.sus .intro h1{font-size:clamp(2.6rem,4.3vw,4.1rem);line-height:1.06}
+.sus .intro h1 em{font-size:1em;line-height:inherit}
+.sus .intro p{max-width:31rem;text-wrap:balance}
+.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 40%,#021744eb 48%,#02174466 54%,transparent 60%)}
+}
