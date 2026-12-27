@@ -56,3 +56,20 @@
 .sus .scena:after{background:linear-gradient(transparent 250px,#021744f2 325px)}
 .sus .intro{padding-top:310px}
 }
+/* Jos, la contact: textul si formularul mai la stanga, cipul mare liber in dreapta, placa pe toata latimea (placa-contact.svg) */
+.contact .cip.nou b{font-size:3.4rem}
+@media(min-width:52.01rem){
+.contact{--st:max(0px,(50vw - 34rem - 3vw)*.9)}
+.contact .doua-c{position:relative;left:calc(-1*var(--st));grid-template-columns:minmax(0,28rem) minmax(0,29rem);gap:2rem 3rem}
+.contact .placa{left:calc((150vw + 26rem - var(--st))/2);top:52%;scale:.66}
+.contact .placa i{inset:auto;left:-1200px;top:-1100px;width:3600px;height:2900px;background-image:url(placa-contact-jos.svg?v=1)}
+.contact .placa i:nth-child(5){background-image:url(placa-contact.svg?v=1)}
+/* doar 3 straturi si luminile separat: cu 5 straturi animatia se sacada */
+.contact .placa i:nth-child(2),.contact .placa i:nth-child(4){display:none}
+.contact .placa i:nth-child(1){transform:translateZ(3px)}.contact .placa i:nth-child(3){transform:translateZ(7.5px)}
+.contact .placa i.lum{left:340px;top:-280px;width:1900px;height:1920px;background-image:url(lumini-contact.svg?v=1);transform:translateZ(13px)}
+.contact .scena:after{background:linear-gradient(90deg,#021744d2 0%,#021744cc calc(50% - 8rem - var(--st)),#02174470 calc(50% + 14rem - var(--st)),transparent calc(50% + 30rem - var(--st)))}
+}
+@media(min-width:52.01rem) and (max-width:85rem){.contact .placa{scale:.56}}
+@media(min-width:110rem){.contact .placa{scale:.8}}
+@media(max-width:52rem){.contact .scena{background-size:auto max(1080px,122%)}.contact .scena:after{background:linear-gradient(#021744e0 0,#02174480 24rem)}}
