@@ -3,7 +3,7 @@ Pe ramura "seria" sta cate un folder ziNN cu fisierele zilei si zi.json. Ruleaza
 Se publica in ordine, cel mult o zi pe zi, de la START incolo (ora Romaniei). Proba: TOATE=1 le pune pe toate cele pregatite."""
 import datetime, json, os, re, subprocess, sys
 from pathlib import Path
-START = '2026-12-30'; HUB = 'reteaua-pe-intelesul-tuturor.html'; BAZA = 'https://mihaitech.ro/'
+START = '2026-12-28'; HUB = 'reteaua-pe-intelesul-tuturor.html'; BAZA = 'https://mihaitech.ro/'
 LUNI = 'ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie'.split()
 
 def prima_pagina(R, z):
