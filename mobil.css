@@ -57,7 +57,7 @@ section:not(footer section){padding-block:2.25rem}
 /* pe telefon placa 3D e o imagine fixa (scena 3D animata tremura pe ecran) */
 @media(max-width:52rem){
 .scena .placa{display:none}
-.sus .scena{perspective:none;background:url(erou-telefon.webp?v=1) 50% calc(172px - min(70.53vw,446px))/min(200vw,1266px) auto no-repeat}
+.sus .scena{perspective:none;background:url(erou-telefon-albastru.webp) 50% calc(172px - min(70.53vw,446px))/min(200vw,1266px) auto no-repeat}
 .contact .scena{perspective:none;background:url(subsol-telefon.webp?v=1) 50% 50%/828px 900px no-repeat}
 .flux i{animation:none!important;display:none}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
@@ -68,7 +68,7 @@ section:not(footer section){padding-block:2.25rem}
 .scena .placa{display:none}
 .scena{perspective:none}
 .scena::before{content:"";position:absolute;background:center/100% 100% no-repeat}
-.sus .scena::before{left:76%;top:47.5%;width:1060px;height:819px;margin:-374px 0 0 -530px;background-image:url(erou-telefon.webp?v=1)}
+.sus .scena::before{left:76%;top:47.5%;width:1060px;height:819px;margin:-374px 0 0 -530px;background-image:url(erou-telefon-albastru.webp)}
 .contact .scena::before{left:82%;top:50%;width:828px;height:900px;margin:-450px 0 0 -414px;background-image:url(subsol-telefon.webp?v=1)}
 .flux i{animation:none!important;display:none}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
@@ -107,7 +107,7 @@ section:not(footer section){padding-block:2.25rem}
 /* == miscare telefon: imaginea bannerului se inclina (misca.js pune --tx si --ty) == */
 @media(max-width:52rem){
 .sus .scena{background:none;--sus:172px}
-.sus .scena::before{content:"";position:absolute;left:50%;top:var(--sus);width:min(200vw,1266px);height:min(154.6vw,978.6px);margin:calc(-1*min(70.53vw,446px)) 0 0 calc(-1*min(100vw,633px));background:url(erou-telefon.webp?v=1) 50%/100% 100% no-repeat}
+.sus .scena::before{content:"";position:absolute;left:50%;top:var(--sus);width:min(200vw,1266px);height:min(154.6vw,978.6px);margin:calc(-1*min(70.53vw,446px)) 0 0 calc(-1*min(100vw,633px));background:url(erou-telefon-albastru.webp) 50%/100% 100% no-repeat}
 }
 @media(max-width:40rem){.sus .scena{--sus:150px}}
 @media(max-width:52rem),(pointer:coarse),(hover:none){

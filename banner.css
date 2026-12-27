@@ -9,3 +9,43 @@
 .sus .intro p{max-width:31rem;text-wrap:balance}
 .sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 40%,#021744eb 48%,#02174466 54%,transparent 60%)}
 }
+/* Butoanele de sus: un singur contur, fara linia care se invarte in jurul lor */
+.sus .butoane .buton::after{content:none}
+.sus .intro .butoane .buton{border:1px solid transparent}
+/* Placa, mai la stanga si putin mai mica: se vad si cipurile din dreapta */
+@media(min-width:52.01rem){
+.sus .placa{left:66%;top:50%;scale:.75}
+.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 calc(50% - 15rem),#021744e6 calc(50% - 7rem),#02174466 calc(50% - 2rem),transparent calc(50% + 2rem))}
+}
+@media(min-width:52.01rem) and (max-width:85rem){.sus .placa{left:70%;scale:.62}}
+@media(min-width:110rem){.sus .placa{left:64.5%;scale:.79}}
+@media(min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){.sus .scena::before{left:72%}}
+/* Totul mai la stanga: textul, butoanele si placa se muta impreuna, cu --st */
+@media(min-width:52.01rem){
+.sus{--st:max(0px,(50vw - 34rem - 4.5vw)*.62)}
+.sus .intro{left:calc(-1*var(--st))}
+.sus .placa{left:calc(66% - var(--st))}
+.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 calc(50% - 15rem - var(--st)),#021744e6 calc(50% - 7rem - var(--st)),#02174466 calc(50% - 2rem - var(--st)),transparent calc(50% + 2rem - var(--st)))}
+}
+@media(min-width:52.01rem) and (max-width:85rem){.sus .placa{left:calc(70% - var(--st))}}
+@media(min-width:110rem){.sus .placa{left:calc(64.5% - var(--st))}}
+@media(min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){.sus .scena::before{left:calc(72% - var(--st))}}
+/* Placa prelungita spre dreapta (3400 px in loc de 2400), cu 6 cipuri noi: placa-lunga.js */
+.sus .cip.nou b{font-size:3.6rem}
+@media(min-width:52.01rem){
+.sus .placa i{right:auto;width:3400px;background-image:url(placa-lunga-jos.svg?v=1)}
+.sus .placa i:nth-child(5){background-image:url(placa-lunga.svg?v=1)}
+}
+/* Telefon: impulsurile de pe trasee (impulsuri.js), in aceeasi cutie si cu aceeasi inclinare ca imaginea */
+.impulsuri{display:none}
+@media(max-width:52rem){
+.impulsuri{display:block;position:absolute;left:50%;top:var(--sus);width:min(200vw,1266px);height:min(154.6vw,978.6px);margin:calc(-1*min(70.53vw,446px)) 0 0 calc(-1*min(100vw,633px))}
+}
+@media(min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){
+.impulsuri{display:block;position:absolute;left:calc(72% - var(--st));top:47.5%;width:1060px;height:819px;margin:-374px 0 0 -530px}
+}
+.impulsuri{pointer-events:none;transform-origin:50% 45.6%;transform:perspective(900px) translate3d(calc(var(--tx,0)*18px),calc(var(--ty,0)*10px),0) rotateY(calc(var(--tx,0)*12deg)) rotateX(calc(var(--ty,0)*-9deg));will-change:transform}
+.impulsuri>div{position:absolute;left:0;top:0;width:2070px;height:1600px;transform-origin:0 0}
+.impulsuri i{position:absolute;left:0;top:0;width:44px;height:11px;border-radius:6px;background:#fffbe8;box-shadow:0 0 0 4px #ff9d2e,0 0 16px 9px #ff9d2e88;offset-rotate:auto;offset-anchor:50% 50%;opacity:0;animation:impuls 4s ease-in infinite}
+.impulsuri.stau i{animation-play-state:paused}
+@keyframes impuls{0%,12%{offset-distance:10%;opacity:0}20%{opacity:1}86%{opacity:1}94%,to{offset-distance:96%;opacity:0}}
