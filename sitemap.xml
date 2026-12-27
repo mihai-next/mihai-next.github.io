@@ -13,6 +13,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mihaitech.ro/en.html"/>
   </url>
   <url>
+    <loc>https://mihaitech.ro/projects.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://mihaitech.ro/packet-shield.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>

@@ -5,11 +5,11 @@ try{theme(localStorage.getItem('mihai-theme')==='dark')}catch{}
 btn.onclick=()=>{theme(!root.classList.contains('dark'));try{localStorage.setItem('mihai-theme',root.classList.contains('dark')?'dark':'light')}catch{}}
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return
 const hero=q('.sus'),portrait=q('.orbit')
-hero.addEventListener('pointermove',ev=>{if(ev.pointerType!='mouse')return
+if(hero&&portrait){hero.addEventListener('pointermove',ev=>{if(ev.pointerType!='mouse')return
 let r=hero.getBoundingClientRect()
 portrait.style.setProperty('--ry',12*(ev.clientX/r.width-.5)+'deg')
 portrait.style.setProperty('--rx',10*(.5-(ev.clientY-r.top)/r.height)+'deg')})
-hero.onpointerleave=()=>portrait.removeAttribute('style')
+hero.onpointerleave=()=>portrait.removeAttribute('style')}
 const io=new IntersectionObserver(items=>items.forEach(({target:t,isIntersecting:v})=>{
 if(!v)return
 io.unobserve(t)
@@ -27,7 +27,7 @@ const m=matchMedia('(max-width:52rem)'),labels=[...document.querySelectorAll('.s
 function syncChips(){if(ad&&ram){ad.textContent=m.matches?'RAM':'AD';ram.textContent=m.matches?'AD':'RAM'}}
 syncChips();m.addEventListener('change',syncChips)
 })()
-function fitBoard(){document.querySelector('.sus .placa').style.setProperty('--bs',Math.min(document.documentElement.clientWidth*(innerWidth<=832?.00079:.00041),innerWidth<=832?.50:.70))}
+function fitBoard(){const p=document.querySelector('.sus .placa');if(p)p.style.setProperty('--bs',Math.min(document.documentElement.clientWidth*(innerWidth<=832?.00079:.00041),innerWidth<=832?.50:.70))}
 fitBoard();addEventListener('resize',fitBoard)
 
 /* meniul de pe telefon */

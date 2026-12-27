@@ -1,14 +1,14 @@
-/* en.html pe telefon: fiecare proiect e un rand cu poza; detaliile se deschid la atingere. Fara JavaScript se vede tot. */
+/* projects.html pe telefon: fiecare proiect e un rand cu poza; detaliile se deschid la atingere. Fara JavaScript se vede tot. */
 (function(){
 var pro=document.querySelector('#proiecte .pro');if(!pro)return;
 var art=[].slice.call(pro.children).filter(function(e){return e.tagName==='ARTICLE'});
 function id(x){return document.getElementById(x)}
 function cu(t){return art.filter(function(a){var h=a.querySelector('h3');return h&&h.textContent.trim()===t})[0]}
 var G=[
- [[id('lab')],'School network security lab','Five separate zones, a firewall and intrusion detection. 23 of 24 tests passed.','proiect-laborator-securitate-retea.jpg'],
- [[cu('Active Directory lab'),id('laborator-ad')],'Active Directory lab','A Windows server and a test company: user, group, shared folder and policy.','active-directory.jpg?v=2'],
+ [[id('lab')],'School network security lab','Five separate zones, a firewall and intrusion detection. 23 of 24 tests passed.','demo0-EN.jpg'],
+ [[cu('Active Directory lab'),id('laborator-ad')],'Active Directory lab','A Windows server and a test company: user, group, shared folder and policy.','active-directory-EN.jpg'],
  [[id('angajat-nou')],'New employee in 1 minute','One script creates the account, group and folder. Another closes access when someone leaves.','an-2.webp'],
- [[id('ai')],'AI network intrusion detection','A neural network that separates normal connections from suspicious ones.','card-ai.webp'],
+ [[id('ai')],'AI network intrusion detection','A neural network that separates normal connections from suspicious ones.','card-ai-EN.webp'],
  [[id('casa')],'Smart home','Three connected Arduino boards: PIN alarm, sensors and an LCD.','casa-inteligenta.webp'],
  [[id('automatizari'),cu('The three scripts at a glance')],'IT automation','Computer inventory, outage alerts and verified daily backups.','auto-inventar-EN.webp'],
  [[cu('Secure school network')],'Secure school network','My degree project: 14 VLANs, Wi-Fi 6 and device access control.','']];

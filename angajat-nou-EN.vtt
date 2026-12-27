@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:05.784
+When a new employee joins, someone has to create an account, a group and a folder.
+
+00:00:05.784 --> 00:00:10.600
+I automated this in Active Directory, with PowerShell, on my lab server.
+
+00:00:11.400 --> 00:00:13.110
+First I run the test mode.
+
+00:00:13.110 --> 00:00:19.490
+The script reads the list of employees and shows what it would create, without changing anything.
+
+00:00:20.200 --> 00:00:21.887
+Then I run it for real.
+
+00:00:21.887 --> 00:00:25.773
+It creates the department, the group and the account.
+
+00:00:25.773 --> 00:00:30.980
+Everyone gets a temporary password, which they change at first sign-in.
+
+00:00:31.700 --> 00:00:36.720
+I check in Active Directory: the user and the group are in the Sales department.
+
+00:00:37.500 --> 00:00:42.780
+Each person gets a personal folder that only they and the administrators can open.
+
+00:00:43.500 --> 00:00:49.689
+When someone leaves, a second script disables the account and removes it from its groups.
+
+00:00:49.689 --> 00:00:51.010
+Nothing is deleted.
+
+00:00:51.800 --> 00:00:56.890
+The account moves to the unit for leavers, with the date and the groups it used to have.
+
+00:00:57.600 --> 00:01:03.325
+This way, accounts are created the same way every time, and people who leave lose their access.
+
+00:01:03.325 --> 00:01:08.930
+I made the scripts with the help of artificial intelligence, then ran and tested them myself.
+

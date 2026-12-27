@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:02.630
+This is my Active Directory lab.
+
+00:00:02.630 --> 00:00:10.640
+I built a small test company on a virtual server running Windows Server 2022, and gave it a static IP address.
+
+00:00:11.400 --> 00:00:15.396
+In the test domain I created an Accounting department.
+
+00:00:15.396 --> 00:00:19.540
+It holds a user, Ana Popa, and a group for the invoices.
+
+00:00:20.300 --> 00:00:22.657
+Ana is a member of the group.
+
+00:00:22.657 --> 00:00:26.640
+Access is given to the group, not to each person.
+
+00:00:27.400 --> 00:00:33.330
+On the invoices folder, the group can read and change files, but it cannot change the permissions.
+
+00:00:34.100 --> 00:00:36.514
+I shared the folder on the network.
+
+00:00:36.514 --> 00:00:42.720
+Between the sharing and the security permissions, the most restrictive one always applies.
+
+00:00:43.500 --> 00:00:48.080
+Then I created a group policy and linked it to the Accounting department.
+
+00:00:48.800 --> 00:00:52.785
+The screen locks after ten minutes and asks for the password.
+
+00:00:52.785 --> 00:00:57.750
+The policy is configured, but I have not tested it on a client computer yet.
+
