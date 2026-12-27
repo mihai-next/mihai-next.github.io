@@ -22,7 +22,7 @@
 @media(min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){.sus .scena::before{left:72%}}
 /* Totul mai la stanga: textul, butoanele si placa se muta impreuna, cu --st */
 @media(min-width:52.01rem){
-.sus{--st:max(0px,(50vw - 34rem - 4.5vw)*.62)}
+.sus{--st:max(0px,(50vw - 34rem - 3vw)*.9)}
 .sus .intro{left:calc(-1*var(--st))}
 .sus .placa{left:calc(66% - var(--st))}
 .sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 calc(50% - 15rem - var(--st)),#021744e6 calc(50% - 7rem - var(--st)),#02174466 calc(50% - 2rem - var(--st)),transparent calc(50% + 2rem - var(--st)))}
@@ -49,3 +49,9 @@
 .impulsuri i{position:absolute;left:0;top:0;width:44px;height:11px;border-radius:6px;background:#fffbe8;box-shadow:0 0 0 4px #ff9d2e,0 0 16px 9px #ff9d2e88;offset-rotate:auto;offset-anchor:50% 50%;opacity:0;animation:impuls 4s ease-in infinite}
 .impulsuri.stau i{animation-play-state:paused}
 @keyframes impuls{0%,12%{offset-distance:10%;opacity:0}20%{opacity:1}86%{opacity:1}94%,to{offset-distance:96%;opacity:0}}
+/* Telefon: imaginea mai sus si umbra mai jos, ca sa se vada bine poza */
+@media(max-width:40rem){
+.sus .scena{--sus:118px}
+.sus .scena:after{background:linear-gradient(transparent 250px,#021744f2 325px)}
+.sus .intro{padding-top:310px}
+}
