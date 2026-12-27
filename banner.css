@@ -34,7 +34,7 @@
 .sus .cip.nou b{font-size:3.6rem}
 @media(min-width:52.01rem){
 .sus .placa i{right:auto;width:3400px;background-image:url(placa-lunga-jos.svg?v=1)}
-.sus .placa i:nth-child(5){background-image:url(placa-lunga.svg?v=1)}
+.sus .placa i:nth-child(5){background-image:url(placa-lunga.svg?v=2)}
 }
 /* Telefon: impulsurile de pe trasee (impulsuri.js), in aceeasi cutie si cu aceeasi inclinare ca imaginea */
 .impulsuri{display:none}
@@ -46,9 +46,10 @@
 }
 .impulsuri{pointer-events:none;transform-origin:50% 45.6%;transform:perspective(900px) translate3d(calc(var(--tx,0)*18px),calc(var(--ty,0)*10px),0) rotateY(calc(var(--tx,0)*12deg)) rotateX(calc(var(--ty,0)*-9deg));will-change:transform}
 .impulsuri>div{position:absolute;left:0;top:0;width:2070px;height:1600px;transform-origin:0 0}
-.impulsuri i{position:absolute;left:0;top:0;width:44px;height:11px;border-radius:6px;background:#fffbe8;box-shadow:0 0 0 4px #ff9d2e,0 0 16px 9px #ff9d2e88;offset-rotate:auto;offset-anchor:50% 50%;opacity:0;animation:impuls 4s ease-in infinite}
+.impulsuri i{position:absolute;left:0;top:0;width:44px;height:11px;border-radius:6px;background:#fffbe8;box-shadow:0 0 0 4px #ff9d2e,0 0 16px 9px #ff9d2e88;offset-rotate:auto;offset-anchor:50% 50%;opacity:0;animation:impuls 3.2s linear infinite}
 .impulsuri.stau i{animation-play-state:paused}
-@keyframes impuls{0%,12%{offset-distance:10%;opacity:0}20%{opacity:1}86%{opacity:1}94%,to{offset-distance:96%;opacity:0}}
+/* un val la 3.2s; fiecare treapta (cip) porneste cu 1.6s mai tarziu, din impulsuri.js */
+@keyframes impuls{0%{offset-distance:17%;opacity:0}7%{opacity:1}58%{opacity:1}66%,to{offset-distance:96%;opacity:0}}
 /* Telefon: imaginea mai sus si umbra mai jos, ca sa se vada bine poza */
 @media(max-width:40rem){
 .sus .scena{--sus:118px}
