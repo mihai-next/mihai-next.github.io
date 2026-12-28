@@ -58,7 +58,8 @@ section:not(footer section){padding-block:2.25rem}
 @media(max-width:52rem){
 .scena .placa{display:none}
 .sus .scena{perspective:none;background:url(erou-telefon-albastru.webp) 50% calc(172px - min(70.53vw,446px))/min(200vw,1266px) auto no-repeat}
-.contact .scena{perspective:none;background:url(subsol-telefon.webp?v=1) 50% 50%/828px 900px no-repeat}
+.contact .scena{perspective:none;background:50% 50%/828px 900px no-repeat}
+.contact.aproape .scena{background-image:url(subsol-telefon.webp?v=1)}
 .flux i{animation:none!important;display:none}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
 .bara{backdrop-filter:none;background:#021744}
@@ -69,7 +70,8 @@ section:not(footer section){padding-block:2.25rem}
 .scena{perspective:none}
 .scena::before{content:"";position:absolute;background:center/100% 100% no-repeat}
 .sus .scena::before{left:76%;top:47.5%;width:1060px;height:819px;margin:-374px 0 0 -530px;background-image:url(erou-telefon-albastru.webp)}
-.contact .scena::before{left:82%;top:50%;width:828px;height:900px;margin:-450px 0 0 -414px;background-image:url(subsol-telefon.webp?v=1)}
+.contact .scena::before{left:82%;top:50%;width:828px;height:900px;margin:-450px 0 0 -414px}
+.contact.aproape .scena::before{background-image:url(subsol-telefon.webp?v=1)}
 .flux i{animation:none!important;display:none}
 .sus .butoane .buton::after{animation:none!important;filter:none;background:#ffac3f99}
 .bara{backdrop-filter:none;background:#021744}
@@ -121,3 +123,5 @@ section:not(footer section){padding-block:2.25rem}
 a.lang{background:#ffac40!important;border-color:#ffac40!important;color:#402400!important;text-shadow:none!important}
 a.lang:hover{background:#ffc77e!important}
 /* == sfarsit contact portocaliu == */
+/* ecrane de telefon obisnuite (cel mult 2x): imaginea mai mica; preload-ul din <head> are aceleasi conditii */
+@media(max-width:52rem) and (max-resolution:2dppx){.sus .scena::before{background-image:url(erou-telefon-1440.webp)}}

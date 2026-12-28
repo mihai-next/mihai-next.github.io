@@ -32,7 +32,7 @@ fitBoard();addEventListener('resize',fitBoard)
 
 /* meniul de pe telefon */
 ;(()=>{
-const bar=document.querySelector('.bara'),nav=bar.querySelector('nav'),b=document.createElement('button'),en=document.documentElement.lang==='en'
+const bar=document.querySelector('.bara'),nav=bar.querySelector('nav'),b=bar.querySelector('.meniu-btn')||document.createElement('button'),en=document.documentElement.lang==='en'
 b.type='button';b.className='meniu-btn'
 function set(open){bar.classList.toggle('deschis',open);b.textContent=open?'✕':'☰';b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',en?(open?'Close menu':'Open menu'):(open?'Închide meniul':'Deschide meniul'))}
 b.onclick=()=>set(!bar.classList.contains('deschis'))
@@ -40,4 +40,11 @@ nav.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})
 document.addEventListener('click',e=>{if(!bar.contains(e.target))set(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('deschis')){set(false);b.focus()}})
 bar.querySelector('.tools').append(b);bar.classList.add('cu-meniu');set(false)
+})()
+
+/* fundalul de la subsol se descarca abia cand te apropii de el */
+;(()=>{
+const c=document.querySelector('.contact');if(!c)return
+const o=new IntersectionObserver(l=>{if(l.some(x=>x.isIntersecting)){c.classList.add('aproape');o.disconnect()}},{rootMargin:'1500px'})
+o.observe(c)
 })()
