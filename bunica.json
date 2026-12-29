@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "id": "Ceo9k55YWqI",
+  "data": "2027-01-04",
+  "t": "De ce nu merge internetul? Adresa IP greșită",
+  "d": "Laptopul Bunicii nu are internet, deși factura e plătită de două ori.",
+  "public": false
+ },
+ {
+  "n": 2,
+  "id": "bpvzGvh8ClA",
+  "data": "2027-01-06",
+  "t": "Site-ul nu se deschide? Misterul DNS-ului",
+  "d": "Bunica are zece minute până la concurs, iar pagina nu se deschide.",
+  "public": false
+ },
+ {
+  "n": 3,
+  "id": "96piTSp2yJw",
+  "data": "2027-01-08",
+  "t": "Care e rețeaua Wi-Fi adevărată? Literă sau cifră",
+  "d": "Două rețele cu nume aproape identice. Una are litera O, cealaltă cifra zero.",
+  "public": false
+ },
+ {
+  "n": 4,
+  "id": "qUuE91p3AGk",
+  "data": "2027-01-11",
+  "t": "Ai câștigat un premiu? Ce ascunde codul QR",
+  "d": "Bunica „a câștigat” un premiu. Mai trebuie doar să scaneze un cod.",
+  "public": false
+ },
+ {
+  "n": 5,
+  "id": "jWC_OQbULBM",
+  "data": "2027-01-13",
+  "t": "Ai primit un cod pe care nu l-ai cerut?",
+  "d": "Primești un cod prin SMS, apoi te sună cineva să i-l spui.",
+  "public": false
+ },
+ {
+  "n": 6,
+  "id": "vOefJD6TJLo",
+  "data": "2027-01-15",
+  "t": "Cine îți controlează calculatorul? Asistență rapidă",
+  "d": "Un necunoscut vrea să te ajute de la distanță. Ce poate să vadă și ce poate să miște?",
+  "public": false
+ },
+ {
+  "n": 7,
+  "id": "ycXWYUwvWHs",
+  "data": "2027-01-18",
+  "t": "Factura vine de la Bunica? Unde ajunge răspunsul",
+  "d": "O factură „de la Bunica”, cu un cont de plată schimbat.",
+  "public": false
+ },
+ {
+  "n": 8,
+  "id": "bYYTeYd3xeI",
+  "data": "2027-01-20",
+  "t": "Cine e al doilea Mihai? Fișierul .pdf.exe",
+  "d": "Trei pasageri în telecabină, patru nume pe ecran.",
+  "public": false
+ },
+ {
+  "n": 9,
+  "id": "ZZP7CtXGGPE",
+  "data": "2027-01-22",
+  "t": "Ceasul te filmează? Camera ascunsă din pensiune",
+  "d": "Cineva o sună pe Bunica în cameră și știe unde și-a pus fularul.",
+  "public": false
+ },
+ {
+  "n": 10,
+  "id": "NDfD3YhGNho",
+  "data": "2027-01-25",
+  "t": "Cine îți vede fotografiile din telefon?",
+  "d": "Un străin îi trimite Bunicii o poză cu ea. De unde o are?",
+  "public": false
+ },
+ {
+  "n": 11,
+  "id": "9xACtQ6_uiA",
+  "data": "2027-01-27",
+  "t": "Hackerul este deja în rețeaua ta!",
+  "d": "E 2:47 noaptea. Pe router sunt șase aparate, dar în casă sunt doar cinci.",
+  "public": false
+ },
+ {
+  "n": 12,
+  "id": "ckzc6O8AxCw",
+  "data": "2027-01-29",
+  "t": "Hotelul fără internet: de unde începem?",
+  "d": "Bunica a moștenit un hotel cu 40 de camere și fără internet.",
+  "public": false
+ },
+ {
+  "n": 13,
+  "id": "hgszMjMGtVo",
+  "data": "2027-02-01",
+  "t": "De unde vine internetul? Misterul fibrei optice",
+  "d": "Mergem după lumină, de la furnizor până în routerul hotelului.",
+  "public": false
+ },
+ {
+  "n": 14,
+  "id": "YxiKXgZYgy8",
+  "data": "2027-02-03",
+  "t": "De ce e rețeaua lentă? Misterul cablului",
+  "d": "Calculatorul merge la 100 în loc de 1000. E de vină internetul?",
+  "public": false
+ },
+ {
+  "n": 15,
+  "id": "N87_dzy-dYo",
+  "data": "2027-02-05",
+  "t": "De ce nu am internet dacă sunt conectat la Wi-Fi?",
+  "d": "Semnalul e plin, dar pagina de rezervări nu se deschide.",
+  "public": false
+ },
+ {
+  "n": 16,
+  "id": "Fpphu736u-A",
+  "data": "2027-02-08",
+  "t": "Construim prima noastră rețea de calculatoare",
+  "d": "Un singur cablu în perete și trei birouri de conectat.",
+  "public": false
+ },
+ {
+  "n": 17,
+  "id": "k1Sn4LRDRHw",
+  "data": "2027-02-10",
+  "t": "Două calculatoare cu aceeași adresă IP: ce se întâmplă?",
+  "d": "Două calculatoare vor aceeași adresă. Pe care îl alege rețeaua?",
+  "public": false
+ },
+ {
+  "n": 18,
+  "id": "YXvJd7e6-lM",
+  "data": "2027-02-12",
+  "t": "Două servere DHCP în aceeași rețea: ce se întâmplă?",
+  "d": "Un router uitat în dulap împarte și el adrese.",
+  "public": false
+ },
+ {
+  "n": 19,
+  "id": "XR2mDV82Tgs",
+  "data": "2027-02-15",
+  "t": "Adresa 169.254: cine ți-a dat-o dacă DHCP nu răspunde?",
+  "d": "O adresă ciudată, pe care nu a dat-o niciun server.",
+  "public": false
+ },
+ {
+  "n": 20,
+  "id": "CQE-PAe1x1Q",
+  "data": "2027-02-17",
+  "t": "Același switch, rețele diferite: misterul VLAN-urilor",
+  "d": "Două calculatoare legate la același switch nu se mai văd.",
+  "public": false
+ },
+ {
+  "n": 21,
+  "id": "IdzLMlvPPJ0",
+  "data": "2027-02-19",
+  "t": "Două VLAN-uri pe un singur cablu: portul trunk",
+  "d": "Recepția merge, concursul nu, deși folosesc același cablu.",
+  "public": false
+ },
+ {
+  "n": 22,
+  "id": "0PzlkEgGlp0",
+  "data": "2027-02-22",
+  "t": "Cum comunică două VLAN-uri? Rutarea inter-VLAN",
+  "d": "Diploma trebuie să treacă dintr-o rețea în alta, în nouă minute.",
+  "public": false
+ },
+ {
+  "n": 23,
+  "id": "tWFs0ZYNBYc",
+  "data": "2027-02-24",
+  "t": "Cine are voie să intre în rețeaua ta? Regulile ACL",
+  "d": "Diplomele au voie să treacă. Pagina recepției, nu.",
+  "public": false
+ },
+ {
+  "n": 24,
+  "id": "j2oAlJa32cI",
+  "data": "2027-02-26",
+  "t": "Hackerul e în același VLAN! Cum izolezi calculatoarele",
+  "d": "Regulile de pe router sunt bune, dar mesajul Hackerului a ajuns la Bunica.",
+  "public": false
+ },
+ {
+  "n": 25,
+  "id": "kVXxPG1A8Xk",
+  "data": "2027-03-01",
+  "t": "Hackerul e pe Wi-Fi-ul tău! Cum izolezi dispozitivele",
+  "d": "Hackerul a scos cablul, dar a rămas în rețea prin Wi-Fi.",
+  "public": false
+ },
+ {
+  "n": 26,
+  "id": "nTz5wpxvOR4",
+  "data": "2027-03-03",
+  "t": "Două rețele Wi-Fi cu același nume: care e cea adevărată?",
+  "d": "Două semnale cu numele hotelului. E unul dintre ele fals?",
+  "public": false
+ },
+ {
+  "n": 27,
+  "id": "OYFHdj18pXo",
+  "data": "2027-03-05",
+  "t": "Pagina de conectare la Wi-Fi-ul hotelului: reală sau falsă?",
+  "d": "Două pagini de conectare. Cum citești adresa, nu doar numele hotelului.",
+  "public": false
+ },
+ {
+  "n": 28,
+  "id": "5hcekuWvjnc",
+  "data": "2027-03-08",
+  "t": "Cine i-a trimis Bunicii mesajul? From și Reply-To",
+  "d": "Două e-mailuri de la hotel, dar recepția confirmă doar unul.",
+  "public": false
+ },
+ {
+  "n": 29,
+  "id": "F6H393EXIO8",
+  "data": "2027-03-10",
+  "t": "Ce se vede în oglinda din poza ta? Date ascunse în poze",
+  "d": "O siluetă în oglindă și locul exact, ascuns în poză.",
+  "public": false
+ },
+ {
+  "n": 30,
+  "id": "z4D8iCZlJ7U",
+  "data": "2027-03-12",
+  "t": "De ce poate oricine deschide albumul tău? Linkul public",
+  "d": "Bunica a trimis albumul doar surorii ei. Hackerul l-a văzut și el.",
+  "public": false
+ }
+]

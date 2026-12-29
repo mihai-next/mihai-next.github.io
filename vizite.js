@@ -1,5 +1,7 @@
 // Adresa de e-mail: se copiaza la apasare, pe calculator (posta.js). Incarcata de aici fiindca vizite.js e pe toate paginile.
 document.head.append(Object.assign(document.createElement("script"),{src:"posta.js?v=1"}));
+// Butoanele "Trimite mai departe" din articole.
+document.head.append(Object.assign(document.createElement("script"),{src:"distribuie.js?v=1"}));
 // Contorul de vizite din josul paginilor. Numara serverul de comentarii: un om, o data pe zi.
 (function(){
 var l=/^127\./.test(location.hostname),en=document.documentElement.lang==='en';

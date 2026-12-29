@@ -1,0 +1,14 @@
+/* pagina seriei Bunica, Mihai si Hackerul */
+.bun{padding-block:clamp(2.25rem,5vw,3.5rem)}.bun section+section{margin-top:clamp(2.75rem,6vw,4rem)}
+.bun h2{font-size:clamp(1.75rem,3.4vw,2.35rem);line-height:1.12;margin-bottom:1.2rem}
+.bun h2:before{content:"";display:block;width:46px;height:4px;background:#d47800;margin-bottom:12px;border-radius:2px}
+.cei3{display:block;width:100%;height:auto;aspect-ratio:1920/670;object-fit:cover;border-radius:18px;margin-bottom:1.5rem}
+.pers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2rem}.pers h3{font-size:1.3rem;line-height:1.3;font-weight:600}.pers p{margin-top:.3rem}
+.eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.4rem}
+.eps a{display:block;color:inherit;text-decoration:none}.eps img{display:block;width:100%;height:auto;border-radius:12px}
+.eps b{display:block;margin-top:.7rem;color:var(--verde);font-weight:600}.eps strong{display:block;font-size:1.2rem;line-height:1.3;font-weight:600}.eps a:hover strong{text-decoration:underline;text-underline-offset:.2em}.eps span{display:block;margin-top:.3rem;line-height:1.5}
+.urm{max-width:54rem}.urm li{display:grid;grid-template-columns:12.5rem minmax(0,1fr);gap:.2rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--linie)}.urm li:first-child{border-top:1px solid var(--linie)}
+.urm time{font-weight:600;color:var(--verde)}.urm strong{display:block;font-size:1.2rem;line-height:1.3;font-weight:600}.urm span{display:block;margin-top:.2rem}
+.rest{margin-top:1.1rem;font-weight:600}
+@media(max-width:60rem){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:44rem){.pers,.eps{grid-template-columns:minmax(0,1fr)}.urm li{grid-template-columns:minmax(0,1fr)}.cei3{aspect-ratio:1920/800;border-radius:12px}}

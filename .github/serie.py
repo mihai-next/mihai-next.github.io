@@ -62,6 +62,8 @@ if __name__ == '__main__':
                 t = b.decode('utf-8')
                 for semn, q in (('', azi), ('-1', st['data'] or azi)):
                     t = t.replace(f'@@DATA{semn}@@', q).replace(f'@@DATA_RO{semn}@@', f'{int(q[8:])} {LUNI[int(q[5:7])-1]} {q[:4]}')
-                assert '@@' not in t, nume; b = t.encode('utf-8')
+                assert '@@' not in t, nume
+                if 'vizite.js' not in t: t = t.replace('</head>', '<script defer src="vizite.js?v=1"></script>\n</head>', 1)
+                b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
         prima_pagina(R, z); sitemap(R, z); meniu(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
