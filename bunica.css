@@ -10,5 +10,6 @@
 .urm{max-width:54rem}.urm li{display:grid;grid-template-columns:12.5rem minmax(0,1fr);gap:.2rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--linie)}.urm li:first-child{border-top:1px solid var(--linie)}
 .urm time{font-weight:600;color:var(--verde)}.urm strong{display:block;font-size:1.2rem;line-height:1.3;font-weight:600}.urm span{display:block;margin-top:.2rem}
 .rest{margin-top:1.1rem;font-weight:600}
+.fisa-b{display:grid;grid-template-columns:18rem minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center}.fisa-b img{display:block;width:100%;height:auto;border:1px solid var(--linie);border-radius:8px}.fisa-b p{max-width:36rem}.fisa-b p+p{margin-top:.9rem}.fisa-b .buton{margin-top:1.4rem}
 @media(max-width:60rem){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:44rem){.pers,.eps{grid-template-columns:minmax(0,1fr)}.urm li{grid-template-columns:minmax(0,1fr)}.cei3{aspect-ratio:1920/800;border-radius:12px}}
+@media(max-width:44rem){.pers,.eps,.fisa-b{grid-template-columns:minmax(0,1fr)}.fisa-b img{max-width:16rem}.fisa-b .buton{display:block;text-align:center}.urm li{grid-template-columns:minmax(0,1fr)}.cei3{aspect-ratio:1920/800;border-radius:12px}}
