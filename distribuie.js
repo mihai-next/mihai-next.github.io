@@ -30,5 +30,5 @@ function cutie(jos){
     d.querySelector('.fb').style.gridColumn='1/-1'}
   return d}
 cap.append(cutie(false));
-var com=document.getElementById('comentarii');if(com)com.before(cutie(true));else if(q('[data-dis]'))q('[data-dis]').append(cutie(true));
+var com=document.getElementById('comentarii');if(com)com.before(cutie(true));else{var f=q('[data-dis]')||q('article');if(f)f.append(cutie(true))}
 })();
