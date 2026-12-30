@@ -16,7 +16,7 @@ concurrency: clipuri
 jobs:
   serie:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,3 +40,8 @@ jobs:
           git pull --rebase
           git push
           gh api -X POST "repos/${{ github.repository }}/pages/builds"
+          echo 'PUBLICAT=DA' >> "$GITHUB_ENV"
+      - name: Anunta Bing
+        if: env.PUBLICAT == 'DA'
+        continue-on-error: true   # daca Bing nu raspunde, ziua ramane publicata
+        run: python .github/indexnow.py

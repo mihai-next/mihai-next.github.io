@@ -1,0 +1,16 @@
+name: Anunta Bing
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: indexnow
+jobs:
+  bing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python .github/indexnow.py
