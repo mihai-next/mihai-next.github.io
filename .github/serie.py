@@ -41,6 +41,7 @@ def sitemap(R, z):
 def cuvinte(t):
     """Cuvintele din articol, pentru cautarea din pagina Articole."""
     x = re.sub(r'<!--.*?-->', ' ', t[t.index('<main>'):t.index('</main>')], flags=re.S); x = x.split('<section id="test">')[0].split('<section id="comentarii"')[0]
+    x = re.sub(r'<div class="autor">.*?</div></div>', ' ', x, flags=re.S)
     return ' '.join(sorted(set(re.findall(r'[\w-]{3,}', html.unescape(re.sub('<[^>]+>', ' ', x)).lower()))))
 
 def articole(R):
@@ -76,6 +77,13 @@ def aprinde(R, n):
         s = f.read_bytes().decode('utf-8'); t = re.sub(rf'<!--zi{n} (.*?) zi{n}-->', r'\1', s, flags=re.S)
         if t != s: f.write_bytes(t.encode('utf-8')); git('add', f.name)
 
+def frumos(R):
+    """Autorul cu poza si "Citeste si" cu imagini, ca la celelalte articole. Daca da gres, ziua se publica oricum."""
+    try:
+        import articol_frumos
+        for x in articol_frumos.ruleaza(R): git('add', x)
+    except Exception as x: print('fara articol_frumos:', x); subprocess.run(['git', 'checkout', '--', '.'])  # raman doar fisierele deja pregatite
+
 def git(*a):
     r = subprocess.run(['git', *a], capture_output=True)
     if r.returncode: sys.exit(f'git {a}: {r.stderr.decode()}')
@@ -109,4 +117,4 @@ if __name__ == '__main__':
                 if 'rss.xml' not in t: t = t.replace('</head>', RSS + '</head>', 1)
                 b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
-        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); rss(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
+        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); rss(R); frumos(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])

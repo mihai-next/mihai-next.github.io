@@ -1,0 +1,19 @@
+/* Articole: autorul cu poza, bannerul clipului langa titlu, "Citeste si" cu imagini. Sursa: SITE_MIHAI/articol_frumos */
+.autor{display:flex;align-items:center;gap:1rem;margin-top:1.6rem;max-width:44rem;line-height:1.45;color:#dce3f1}
+.autor img{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #ffac40;background:#0b3fb0}
+.autor b{display:block;color:#fff;font-size:1.15rem;font-weight:600}.autor span{display:block}.autor .cand{color:#b9c5de;font-size:.98rem;margin-top:.15rem}
+.cap .ban{position:relative;display:block;margin-top:1.4rem;border-radius:16px;overflow:hidden;border:2px solid #ffac3f88;aspect-ratio:16/9;background:#021744}
+.cap .ban img{display:block;width:100%;height:100%;object-fit:cover}
+.cap .ban:hover,.cap .ban:focus-visible{border-color:#ffac40}
+.cap .ban i{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:13px;background:#c4141f;display:grid;place-items:center;box-shadow:0 4px 18px #0008}
+.cap .ban i::after{content:"";border:solid transparent;border-width:10px 0 10px 17px;border-left-color:#fff;margin-left:4px}
+@media(min-width:60.01rem){.cap .lat.cu-ban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,27rem);column-gap:3rem;align-items:start}
+.cu-ban>*{grid-column:1}.cu-ban>.fir-p{grid-column:1/-1}.cu-ban>.ban{grid-column:2;grid-row:2/span 2;margin-top:.5rem}.cu-ban>.autor{grid-column:2;grid-row:4/span 2;margin-top:1.4rem;align-self:start}}
+ul.puncte.cu-poze{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:none;margin-top:1rem;padding:0;list-style:none}
+ul.puncte.cu-poze li{margin:0;padding:0}ul.puncte.cu-poze li::before{content:none}
+ul.puncte.cu-poze a{display:block;height:100%;background:var(--foaie);border:1px solid var(--linie);border-radius:14px;overflow:hidden;color:var(--text);font-weight:600;line-height:1.35;text-decoration:none}
+ul.puncte.cu-poze a:hover{border-color:#d47800}ul.puncte.cu-poze img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+ul.puncte.cu-poze span{display:block;padding:.75rem .9rem .95rem}
+@media(max-width:44rem){ul.puncte.cu-poze{grid-template-columns:1fr 1fr;gap:.8rem}ul.puncte.cu-poze span{padding:.65rem .7rem .8rem;font-size:1rem}.autor{align-items:flex-start;margin-top:1.3rem}.autor img{width:64px;height:64px}}
+@media(max-width:44rem){.cu-ban .butoane a[href*="youtube.com/watch"]{display:none}}
+@media(max-width:22rem){ul.puncte.cu-poze{grid-template-columns:1fr}}
