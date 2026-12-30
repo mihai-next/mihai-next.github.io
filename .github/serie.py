@@ -56,6 +56,20 @@ def articole(R):
         return m[1] + json.dumps(d, ensure_ascii=False) + '</script>'
     f.write_bytes(re.sub(r'(<script type="application/ld\+json">)(.*?)</script>', ld, s, flags=re.S).encode('utf-8'))
 
+RSS = '<link rel="alternate" type="application/rss+xml" title="mihaitech.ro, articole noi" href="https://mihaitech.ro/rss.xml">\n'
+def rss(R):
+    """rss.xml din pagina Articole, cele mai noi primele: pentru Feedly si alte cititoare."""
+    from email.utils import format_datetime
+    R = Path(R); e = lambda x: html.escape(html.unescape(x)); l = []
+    for f in re.findall(r'<a class="ac rand" href="([^"]+)">', (R/'articole.html').read_text(encoding='utf-8')):
+        if f == HUB: continue
+        t = (R/f).read_text(encoding='utf-8'); g = lambda x: re.search(x, t)[1]
+        l.append((g(r'"datePublished": "([\d-]+)"'), f, g(r'property="og:title" content="([^"]+)"'), g(r'name="description" content="([^"]+)"')))
+    l.sort(key=lambda x: x[0], reverse=True)
+    d = lambda z: format_datetime(datetime.datetime.fromisoformat(z + 'T10:05:00+02:00'))
+    b = ''.join(f'<item><title>{e(t)}</title><link>{BAZA}{f}</link><guid isPermaLink="true">{BAZA}{f}</guid><pubDate>{d(z)}</pubDate><description>{e(x)}</description></item>\n' for z, f, t, x in l)
+    (R/'rss.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>mihaitech.ro: IT și securitate pe înțelesul tuturor</title><link>{BAZA}</link><description>Articole noi de Mihai Emil Laposi: rețele, telefoane, conturi și înșelătorii online.</description><language>ro</language><lastBuildDate>{d(l[0][0])}</lastBuildDate><atom:link href="{BAZA}rss.xml" rel="self" type="application/rss+xml"/>\n{b}</channel></rss>\n', encoding='utf-8', newline='\n')
+
 def aprinde(R, n):
     """Legaturile spre ziua n, pregatite din timp in dictionar (<!--ziN ... ziN-->), devin vizibile."""
     for f in Path(R).glob('*.html'):
@@ -92,6 +106,7 @@ if __name__ == '__main__':
                 for semn, reper in (('sus', 'Mihai Emil Laposi</a>'), ('cap', '</head>')):
                     x = re.search(f'<!-- retele-{semn} -->.*?<!-- /retele-{semn} -->\\n?', acasa, re.S)
                     if x and f'<!-- retele-{semn} -->' not in t: t = t.replace(reper, reper + x[0] if semn == 'sus' else x[0] + reper, 1)
+                if 'rss.xml' not in t: t = t.replace('</head>', RSS + '</head>', 1)
                 b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
-        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
+        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); rss(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
