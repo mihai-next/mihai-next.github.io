@@ -117,4 +117,4 @@ if __name__ == '__main__':
                 if 'rss.xml' not in t: t = t.replace('</head>', RSS + '</head>', 1)
                 b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
-        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); rss(R); frumos(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
+        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); rss(R); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml'); frumos(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'rss.xml', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
