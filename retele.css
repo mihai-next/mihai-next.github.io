@@ -1,7 +1,7 @@
 /* Bara cu retelele sociale, sus in stanga, si mesajul despre cookie-uri. Sursa: SITE_MIHAI/retele_sus */
 /* Pe calculator: pe linia cu numele. Pe telefon: retele.js le muta primele in meniul cu trei linii. */
 .rsus{display:flex;align-items:center;flex:none;margin:0 auto 0 0;font-family:Barlow,"Segoe UI",sans-serif;text-shadow:none}
-@media(min-width:52.01rem){.bara .lat:has(>.rsus){gap:.25rem 1rem;width:min(76rem,100% - 2.5rem)}}
+@media(min-width:52.01rem){.bara .lat:has(>.rsus){gap:.25rem 1rem;width:auto;max-width:none;margin-left:1.5rem;margin-right:max(1.25rem,(100% - 76rem)*.65 + 2.75rem)}}
 @media(min-width:62.01rem) and (max-width:76rem){.bara .lat:has(>.rsus){gap:.25rem .6rem}.bara .rsus .rs.rs{width:29px}.bara .lat:has(>.rsus) ul{gap:0 .7rem}.bara .lat:has(>.rsus)>.nume{font-size:1.2rem}.bara li:has(>a[href$="#retele"]){display:none}}
 @media(max-width:62rem){.bara .lat>.rsus{display:none}}
 .bara nav>.rsus{padding:.5rem 0;gap:.4rem}.bara nav>.rsus .rs.rs{width:48px;height:48px}.bara nav>.rsus svg{width:25px;height:25px}
