@@ -36,6 +36,8 @@ def sitemap(R, z):
     for x in (HUB, z['f']):
         s = re.sub(r'  <url>\s*<loc>' + re.escape(BAZA + x) + r'</loc>.*?</url>\n', '', s, flags=re.S)
         k = '  <url>\n    <loc>https://mihaitech.ro/packet-shield.html'; assert s.count(k) == 1; s = s.replace(k, f'  <url>\n    <loc>{BAZA}{x}</loc>\n    <lastmod>{z["data"]}</lastmod>\n  </url>\n' + k)
+    for x in ('', 'articole.html'):   # se schimba si ele in fiecare zi noua: Google afla din lastmod, fara cerere manuala
+        s, n = re.subn(r'(<loc>' + re.escape(BAZA + x) + r'</loc>\s*<lastmod>)[\d-]+', lambda m: m[1] + z['data'], s); assert n == 1, x
     p.write_text(s, encoding='utf-8', newline='\n')
 
 def cuvinte(t):
