@@ -1,0 +1,45 @@
+/* Butonul de accesibilitate (acces.js). Marimile sunt in px, ca panoul sa nu creasca odata cu textul paginii. */
+#acces{position:fixed;left:16px;bottom:16px;z-index:55;font:400 16px/1.35 Barlow,"Segoe UI",sans-serif}
+#acces[hidden],#acces [hidden]{display:none!important}
+#acces button{font:inherit;cursor:pointer;margin:0;box-sizing:border-box}
+#acces .ac-b{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:50%;border:2px solid #fff;background:#0649db;color:#fff;box-shadow:0 3px 12px #0005}
+#acces .ac-b:hover{background:#032673}
+#acces .ac-b svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}#acces .ac-b circle{fill:currentColor;stroke:none}
+#acces button:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+#ac-p{position:absolute;left:0;bottom:60px;width:min(320px,calc(100vw - 32px));max-height:calc(100vh - 100px);overflow:auto;box-sizing:border-box;padding:14px 16px 16px;border-radius:14px;border:1px solid #3b63c4;background:#021a4d;color:#fff;box-shadow:0 12px 36px #0007}
+#acces .ac-t,#acces .ac-m,#acces .ac-o{display:flex;align-items:center;gap:10px}
+#acces .ac-t{justify-content:space-between;font-size:19px;margin-bottom:6px}
+#acces .ac-x{width:44px;height:44px;margin:-6px -10px -6px 0;border:0;border-radius:8px;background:none;color:#fff;font-size:28px;line-height:1}
+#acces .ac-m{padding:8px 0;font-weight:600}#acces .ac-m span{flex:1}#acces output{min-width:46px;text-align:center}
+#acces .ac-m button{width:44px;height:44px;padding:0;border:1px solid #7f9be0;border-radius:9px;background:#0b2f80;color:#fff;font-weight:600}
+#acces .ac-m button:disabled{opacity:.45;cursor:default}
+#acces .ac-o{width:100%;min-height:54px;padding:7px 0;border:0;border-top:1px solid #274795;background:none;color:#fff;text-align:left}
+#acces .ac-o span{flex:1}#acces .ac-o b{display:block;font-weight:600}#acces .ac-o small{font-size:14px;color:#c7d0e4}
+#acces .ac-o i{flex:none;position:relative;width:46px;height:26px;border-radius:13px;background:#50669c}
+#acces .ac-o i:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+#acces [aria-checked=true] i{background:#ffac40}#acces [aria-checked=true] i:after{left:23px;background:#402400}
+#acces .ac-r{width:100%;min-height:44px;margin-top:8px;border:0;border-radius:9px;background:#ffac40;color:#402400;font-weight:600}
+/* cat timp mesajul despre cookie-uri ocupa josul ecranului */
+@media(max-width:62rem){body:has(#ck) #acces{display:none}}
+/* ce schimba in pagina */
+.ac-linkuri body a:not(#acces a){text-decoration:underline!important;text-underline-offset:.2em}
+.ac-clar body :where(p,li,dd,dt,td,th,label,summary,small,h1,h2,h3):not(#acces *){letter-spacing:.04em!important;word-spacing:.12em!important}
+.ac-clar body :where(p,li,dd,td):not(#acces *){line-height:1.95!important}
+.ac-stop{scroll-behavior:auto!important}
+.ac-stop *,.ac-stop *:before,.ac-stop *:after{animation:none!important;transition:none!important}
+.ac-contrast{color-scheme:dark;--fond:#000!important;--foaie:#000!important;--noapte:#000!important;--text:#fff!important;--stins:#fff!important;--linie:#fff!important;--verde:#ffe14d!important;--semnal:#ffe14d!important;background:#000}
+.ac-contrast body :not(#acces,#acces *,img,video,svg,svg *,i,.scena,.scena *){background-color:#000!important;background-image:none!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;text-shadow:none!important}
+.ac-contrast body{background:#000!important}
+.ac-contrast body a:not(#acces a),.ac-contrast body a:not(#acces a) :not(img,svg,svg *,i),.ac-contrast body summary,.ac-contrast body button:not(#acces button){color:#ffe14d!important}
+.ac-contrast body .buton,.ac-contrast body button:not(#acces button){border:2px solid #ffe14d!important}
+/* prima pagina: poza e in fundalul .scena, deci textul de peste ea ramane transparent */
+.ac-contrast body .sus,.ac-contrast body .sus :not(#acces,.buton,.buton *,.scena,.scena *,img,i){background-color:transparent!important}
+.ac-contrast .scena:after{background:linear-gradient(90deg,#000 38%,#000c 46%,transparent 58%)!important}
+@media(max-width:60rem){.ac-contrast .scena:after{background:linear-gradient(transparent 250px,#000 340px)!important}}
+/* textul marit sa incapa si pe telefon */
+.ac-mare body :where(p,li,a,h1,h2,h3,b,span,code,dd,td):not(#acces *){overflow-wrap:anywhere;min-width:0}
+.ac-mare body .cat{display:flex!important;flex-wrap:wrap}.ac-mare body .cat button{flex:0 1 auto;white-space:nowrap;padding-inline:.7em}
+.ac-contrast body button[aria-pressed=true]:not(#acces *),.ac-contrast body [aria-current=page]:not(#acces *){background-color:#ffe14d!important;color:#000!important}
+.ac-mare body :is(.buton,.wa,.fb,.ln,.cat a,.cat button):not(#acces *){white-space:normal}
+@media(max-width:40rem){.ac-mare header .nume{font-size:18px;letter-spacing:0}.ac-mare header .tools{gap:5px}.ac-mare .ghid{flex-direction:column;align-items:flex-start}}
+@media print{#acces{display:none!important}}

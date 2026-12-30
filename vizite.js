@@ -4,6 +4,8 @@ document.head.append(Object.assign(document.createElement("script"),{src:"posta.
 document.head.append(Object.assign(document.createElement("script"),{src:"distribuie.js?v=1"}));
 // Bara cu retelele sociale si mesajul despre cookie-uri, pentru paginile care nu le au scrise in ele.
 if(!document.querySelector('script[src*="retele.js"]'))document.head.append(Object.assign(document.createElement("script"),{src:"/retele.js?v=3"}));
+// Butonul de accesibilitate din stanga jos.
+document.head.append(Object.assign(document.createElement("script"),{src:"/acces.js?v=1"}));
 // Contorul de vizite din josul paginilor. Numara serverul de comentarii: un om, o data pe zi.
 (function(){
 var l=/^127\./.test(location.hostname),en=document.documentElement.lang==='en';
