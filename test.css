@@ -1,0 +1,15 @@
+/* Testul de la sfarsitul paginilor (test.js) */
+.tst{max-width:44rem;display:grid;gap:1.1rem;margin-top:1.25rem}
+.tst fieldset{margin:0;min-width:0;border:1px solid var(--linie);border-radius:16px;background:var(--foaie);padding:1.2rem 1.3rem}
+.tst legend{float:left;width:100%;padding:0;margin-bottom:.8rem;font-weight:600;font-size:1.15rem;line-height:1.35}
+.tst label{clear:both;display:flex;gap:.75rem;align-items:center;min-height:48px;padding:.55rem .9rem;border:1.5px solid var(--linie);border-radius:10px;line-height:1.35;cursor:pointer}
+.tst label+label{margin-top:.5rem}.tst label:hover{border-color:#d47800}
+.tst input{width:1.25rem;height:1.25rem;flex:none;margin:0;accent-color:#d47800}
+.tst label:has(:focus-visible){outline:3px solid #ee8700;outline-offset:2px}
+.tst .bun{border-color:#17804a;background:#17804a22}.tst .rau{border-color:#c0392b;background:#c0392b1f}
+.tst .ex{margin-top:.8rem}.tst .jos-t{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.2rem}
+.tst .buton{border:0;font:600 1.0938rem/1.3 Barlow,"Segoe UI",sans-serif;cursor:pointer}
+.tst .nota-t{margin:0;font-weight:600}
+@media(max-width:44rem){.tst fieldset{padding:1rem}.tst .jos-t .buton{width:100%}}
+/* Tabelele cu trei coloane: pe telefon, fiecare rand devine un bloc */
+@media(max-width:44rem){.stiva thead{display:none}.stiva :is(table,tbody,tr,th,td){display:block}.stiva tr{padding:.85rem 1rem;border-bottom:1px solid var(--linie)}.stiva tr:last-child{border-bottom:0}.stiva :is(th,td){padding:0;border:0}.stiva th{font-size:1.1rem}.stiva td{margin-top:.3rem}.stiva td::before{content:attr(data-t) ": ";color:var(--stins)}}

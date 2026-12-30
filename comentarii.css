@@ -26,3 +26,5 @@
 :is(.adm,.adm-r,.adm-b) :is(button,textarea):focus-visible{outline:3px solid #ee8700;outline-offset:2px}
 .adm-b{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.25rem;font-size:1rem}
 @media(max-width:44rem){.fi button{width:100%}.fi input#com-nume{max-width:none}.com>li,.fi{padding:1.1rem}}
+
+.dis-jos+#comentarii{margin-top:clamp(2.75rem,6vw,4rem)}

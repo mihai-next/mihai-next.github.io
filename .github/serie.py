@@ -1,7 +1,7 @@
 """Seria "Reteaua pe intelesul tuturor": publica in fiecare zi o zi noua (articol + film + imagini).
 Pe ramura "seria" sta cate un folder ziNN cu fisierele zilei si zi.json. Ruleaza din .github/workflows/serie.yml, in folderul site-ului.
 Se publica in ordine, cel mult o zi pe zi, de la START incolo (ora Romaniei). Proba: TOATE=1 le pune pe toate cele pregatite."""
-import datetime, json, os, re, subprocess, sys
+import datetime, html, json, os, re, subprocess, sys
 from pathlib import Path
 START = '2026-12-28'; HUB = 'reteaua-pe-intelesul-tuturor.html'; BAZA = 'https://mihaitech.ro/'
 LUNI = 'ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie'.split()
@@ -38,6 +38,30 @@ def sitemap(R, z):
         k = '  <url>\n    <loc>https://mihaitech.ro/packet-shield.html'; assert s.count(k) == 1; s = s.replace(k, f'  <url>\n    <loc>{BAZA}{x}</loc>\n    <lastmod>{z["data"]}</lastmod>\n  </url>\n' + k)
     p.write_text(s, encoding='utf-8', newline='\n')
 
+def cuvinte(t):
+    """Cuvintele din articol, pentru cautarea din pagina Articole."""
+    x = re.sub(r'<!--.*?-->', ' ', t[t.index('<main>'):t.index('</main>')], flags=re.S); x = x.split('<section id="test">')[0].split('<section id="comentarii"')[0]
+    return ' '.join(sorted(set(re.findall(r'[\w-]{3,}', html.unescape(re.sub('<[^>]+>', ' ', x)).lower()))))
+
+def articole(R):
+    """Zilele publicate apar in pagina Articole, inainte de dictionar. Se poate rula de mai multe ori."""
+    f = Path(R)/'articole.html'; s = f.read_bytes().decode('utf-8'); s = re.sub(r'<li data-s="zi".*?</li>', '', s, flags=re.S); li = ''
+    for i, x in enumerate(re.findall(r'<li><a href="([^"]+)">', (Path(R)/HUB).read_text(encoding='utf-8').split('class="lat serie"')[1])):
+        t = (Path(R)/x).read_text(encoding='utf-8'); g = lambda r: re.search(r, t, re.S)[1]
+        li += f'<li data-s="zi" data-c="retea" data-k="{html.escape(cuvinte(t))}"><a class="ac rand" href="{x}"><img src="{g(chr(60) + "video.*?poster=.([^ ]+?)[" + chr(34) + "]")}" width="1280" height="720" alt="" loading=lazy><span class="at"><i>Rețea, ziua {i+1}</i><strong>{g("<h1>(.*?)</h1>")}</strong><span>{g("name=.description. content=.([^" + chr(34) + "]+)")}</span><b>Citește articolul</b></span></a></li>'
+    k = '<li data-s="dic"' if '<li data-s="dic"' in s else '</ul>'; j = s.index(k, s.index('<ul class="lista">')); s = s[:j] + li + s[j:]
+    def ld(m):
+        d = json.loads(m[2]); l = re.findall(r'<a class="ac rand" href="([^"]+)">.*?<strong>(.*?)</strong>', s, re.S)
+        d['mainEntity']['itemListElement'] = [{'@type': 'ListItem', 'position': i+1, 'url': BAZA + a, 'name': html.unescape(b)} for i, (a, b) in enumerate(l)]
+        return m[1] + json.dumps(d, ensure_ascii=False) + '</script>'
+    f.write_bytes(re.sub(r'(<script type="application/ld\+json">)(.*?)</script>', ld, s, flags=re.S).encode('utf-8'))
+
+def aprinde(R, n):
+    """Legaturile spre ziua n, pregatite din timp in dictionar (<!--ziN ... ziN-->), devin vizibile."""
+    for f in Path(R).glob('*.html'):
+        s = f.read_bytes().decode('utf-8'); t = re.sub(rf'<!--zi{n} (.*?) zi{n}-->', r'\1', s, flags=re.S)
+        if t != s: f.write_bytes(t.encode('utf-8')); git('add', f.name)
+
 def git(*a):
     r = subprocess.run(['git', *a], capture_output=True)
     if r.returncode: sys.exit(f'git {a}: {r.stderr.decode()}')
@@ -70,4 +94,4 @@ if __name__ == '__main__':
                     if x and f'<!-- retele-{semn} -->' not in t: t = t.replace(reper, x[0] + reper, 1)
                 b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
-        prima_pagina(R, z); sitemap(R, z); meniu(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
+        prima_pagina(R, z); sitemap(R, z); meniu(R); aprinde(R, n); articole(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'articole.html', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
