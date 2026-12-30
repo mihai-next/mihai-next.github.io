@@ -28,3 +28,12 @@
 @media(max-width:44rem){.fi button{width:100%}.fi input#com-nume{max-width:none}.com>li,.fi{padding:1.1rem}}
 
 .dis-jos+#comentarii{margin-top:clamp(2.75rem,6vw,4rem)}
+
+/* like si dislike */
+.vot{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.8rem}
+.vot button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-width:64px;min-height:44px;padding:.3rem .9rem;border:1px solid #7288b5;border-radius:24px;background:none;color:inherit;font:600 1rem Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums;cursor:pointer}
+.vot svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}.vot svg.vot-rau{transform:rotate(180deg)}
+.vot button[aria-pressed=true]{background:#1b469f;border-color:#1b469f;color:#fff}html.dark .vot button[aria-pressed=true]{background:#ffac40;border-color:#ffac40;color:#402400}
+.vot button[aria-pressed=true] svg{fill:currentColor;fill-opacity:.35}
+@media(hover:hover){.vot button:hover{border-color:#ee8700}}
+.vot button:focus-visible{outline:3px solid #ee8700;outline-offset:2px}.vot-s:empty{display:none}

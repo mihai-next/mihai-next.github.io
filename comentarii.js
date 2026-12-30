@@ -9,7 +9,20 @@ function el(n,x,c){var e=document.createElement(n);if(x!=null)e.textContent=x;if
 function timp(ms){var e=el('time',new Date(ms).toLocaleDateString('ro-RO',{day:'numeric',month:'long',year:'numeric'}));e.dateTime=new Date(ms).toISOString();return e}
 function unul(c){var li=el('li'),h=el('p',null,'cine');h.append(el('b',c.nume),timp(c.creat));li.append(h,el('p',c.text,'ce'));
   if(c.raspuns){var r=el('div',null,'rasp'),k=el('p',null,'cine'),i=el('img');i.src='portret-cip.webp';i.width=i.height=32;i.alt='';k.append(i,el('b','Mihai'),el('span','Autor','aut'),timp(c.raspuns_la));r.append(k,el('p',c.raspuns,'ce'));li.append(r)}
-  if(jeton)li.append(butoane(c));return li}
+  li.append(voturi(c));if(jeton)li.append(butoane(c));return li}
+/* like / dislike: browserul tine minte votul si un numar la intamplare, facut abia la primul vot */
+var CV='com-voturi',mele={};try{mele=JSON.parse(localStorage.getItem(CV))||{}}catch(e){}
+var DEGET='M7 10.5V21H3.5V10.5zM7 10.5 11 2.8c1.5 0 2.6 1.1 2.6 2.6V9h5.1c1.3 0 2.2 1.2 1.9 2.4l-1.8 7.5c-.3 1.2-1.3 2.1-2.5 2.1H7';
+function deget(jos){var N='http://www.w3.org/2000/svg',s=document.createElementNS(N,'svg'),d=document.createElementNS(N,'path');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');if(jos)s.setAttribute('class','vot-rau');d.setAttribute('d',DEGET);s.append(d);return s}
+function voturi(c){var d=el('div',null,'vot'),z=el('span',null,'vot-s'),L=[[1,'Îmi place','da'],[-1,'Nu îmi place','nu']],B=L.map(function(o){var e=buton(null);e.title=o[1];e.append(deget(o[0]<0),el('span'));e.onclick=function(){apasa(o[0])};return e});
+  d.setAttribute('role','group');d.setAttribute('aria-label','Votează comentariul');z.setAttribute('role','status');
+  function arata(){L.forEach(function(o,i){var n=c[o[2]]||0;B[i].setAttribute('aria-pressed',mele[c.id]===o[0]);B[i].setAttribute('aria-label',o[1]+', '+n+(n===1?' vot':' voturi'));B[i].lastChild.textContent=n})}
+  function apasa(v){if(d.dataset.lucru)return;d.dataset.lucru=1;z.textContent='';if(mele[c.id]===v)v=0;
+    if(!mele.cine)mele.cine=Array.from(crypto.getRandomValues(new Uint8Array(16)),function(x){return x.toString(16).padStart(2,'0')}).join('');
+    fetch(url+'/vot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:c.id,v:v,cine:mele.cine})}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(x){
+      c.da=x.da;c.nu=x.nu;if(v)mele[c.id]=v;else delete mele[c.id];try{localStorage.setItem(CV,JSON.stringify(mele))}catch(e){}arata()
+    }).catch(function(s){z.textContent=s===429?'Prea multe voturi. Încearcă mai târziu.':s===404?'Comentariul nu mai există.':'Votul nu a mers. Încearcă din nou.'}).finally(function(){delete d.dataset.lucru})}
+  arata();d.append(B[0],B[1],z);return d}
 /* butoanele autorului: apar doar in browserul in care Mihai le-a pornit din pagina lui; serverul verifica jetonul la fiecare apasare */
 var CJ='com-autor',jeton='';try{jeton=localStorage.getItem(CJ)||''}catch(e){}
 function uita(){jeton='';try{localStorage.removeItem(CJ)}catch(e){}incarca()}
