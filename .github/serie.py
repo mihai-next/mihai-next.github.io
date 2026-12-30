@@ -64,6 +64,10 @@ if __name__ == '__main__':
                     t = t.replace(f'@@DATA{semn}@@', q).replace(f'@@DATA_RO{semn}@@', f'{int(q[8:])} {LUNI[int(q[5:7])-1]} {q[:4]}')
                 assert '@@' not in t, nume
                 if 'vizite.js' not in t: t = t.replace('</head>', '<script defer src="vizite.js?v=1"></script>\n</head>', 1)
+                acasa = (R/'index.html').read_text(encoding='utf-8')   # bara cu retelele sociale, ca pe prima pagina
+                for semn, reper in (('sus', '<header class="bara">'), ('cap', '</head>')):
+                    x = re.search(f'<!-- retele-{semn} -->.*?<!-- /retele-{semn} -->\\n?', acasa, re.S)
+                    if x and f'<!-- retele-{semn} -->' not in t: t = t.replace(reper, x[0] + reper, 1)
                 b = t.encode('utf-8')
             (R/nume).write_bytes(b); git('add', nume)
         prima_pagina(R, z); sitemap(R, z); meniu(R); st = {'nr': n, 'data': azi}; ultima.write_text(json.dumps(st)); git('add', 'index.html', 'sitemap.xml', 'serie.json'); print('pregatit: ziua', n, z['f'])
