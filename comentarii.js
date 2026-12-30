@@ -14,15 +14,17 @@ function unul(c){var li=el('li'),h=el('p',null,'cine');h.append(el('b',c.nume),t
 var CV='com-voturi',mele={};try{mele=JSON.parse(localStorage.getItem(CV))||{}}catch(e){}
 var DEGET='M7 10.5V21H3.5V10.5zM7 10.5 11 2.8c1.5 0 2.6 1.1 2.6 2.6V9h5.1c1.3 0 2.2 1.2 1.9 2.4l-1.8 7.5c-.3 1.2-1.3 2.1-2.5 2.1H7';
 function deget(jos){var N='http://www.w3.org/2000/svg',s=document.createElementNS(N,'svg'),d=document.createElementNS(N,'path');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');if(jos)s.setAttribute('class','vot-rau');d.setAttribute('d',DEGET);s.append(d);return s}
-function voturi(c){var d=el('div',null,'vot'),z=el('span',null,'vot-s'),L=[[1,'Îmi place','da'],[-1,'Nu îmi place','nu']],B=L.map(function(o){var e=buton(null);e.title=o[1];e.append(deget(o[0]<0),el('span'));e.onclick=function(){apasa(o[0])};return e});
-  d.setAttribute('role','group');d.setAttribute('aria-label','Votează comentariul');z.setAttribute('role','status');
-  function arata(){L.forEach(function(o,i){var n=c[o[2]]||0;B[i].setAttribute('aria-pressed',mele[c.id]===o[0]);B[i].setAttribute('aria-label',o[1]+', '+n+(n===1?' vot':' voturi'));B[i].lastChild.textContent=n})}
-  function apasa(v){if(d.dataset.lucru)return;d.dataset.lucru=1;z.textContent='';if(mele[c.id]===v)v=0;
+function voturi(c,art){var ch=art?'p:'+p:c.id,d=el('div',null,'vot'),z=el('span',null,'vot-s'),L=art?[[1,'Da','da'],[-1,'Nu','nu']]:[[1,'Îmi place','da'],[-1,'Nu îmi place','nu']],B=L.map(function(o){var e=buton(null);if(!art)e.title=o[1];e.append(deget(o[0]<0));if(art)e.append(o[1]);e.append(el('span'));e.onclick=function(){apasa(o[0])};return e});
+  d.setAttribute('role','group');d.setAttribute('aria-label',art?'Ți-a fost util articolul?':'Votează comentariul');z.setAttribute('role','status');
+  function arata(){L.forEach(function(o,i){var n=c[o[2]]||0;B[i].setAttribute('aria-pressed',mele[ch]===o[0]);B[i].setAttribute('aria-label',o[1]+', '+n+(n===1?' vot':' voturi'));B[i].lastChild.textContent=art&&!n?'':n})}
+  function apasa(v){if(d.dataset.lucru)return;d.dataset.lucru=1;z.textContent='';if(mele[ch]===v)v=0;
     if(!mele.cine)mele.cine=Array.from(crypto.getRandomValues(new Uint8Array(16)),function(x){return x.toString(16).padStart(2,'0')}).join('');
-    fetch(url+'/vot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:c.id,v:v,cine:mele.cine})}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(x){
-      c.da=x.da;c.nu=x.nu;if(v)mele[c.id]=v;else delete mele[c.id];try{localStorage.setItem(CV,JSON.stringify(mele))}catch(e){}arata()
-    }).catch(function(s){z.textContent=s===429?'Prea multe voturi. Încearcă mai târziu.':s===404?'Comentariul nu mai există.':'Votul nu a mers. Încearcă din nou.'}).finally(function(){delete d.dataset.lucru})}
+    fetch(url+'/vot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(art?{p:p,v:v,cine:mele.cine}:{id:c.id,v:v,cine:mele.cine})}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(x){
+      c.da=x.da;c.nu=x.nu;if(v)mele[ch]=v;else delete mele[ch];try{localStorage.setItem(CV,JSON.stringify(mele))}catch(e){}arata();if(art&&v)z.textContent=v>0?'Mulțumesc! Mă bucur că te-a ajutat.':'Mulțumesc! Scrie-mi mai jos ce a lipsit.'
+    }).catch(function(s){z.textContent=s===429?'Prea multe voturi. Încearcă mai târziu.':s===404&&!art?'Comentariul nu mai există.':'Votul nu a mers. Încearcă din nou.'}).finally(function(){delete d.dataset.lucru})}
   arata();d.append(B[0],B[1],z);return d}
+/* „Ti-a fost util articolul?”, deasupra comentariilor */
+var util=null;function parere(a){if(util||!a)return;util=el('div',null,'util');util.append(el('p','Ți-a fost util articolul?'),voturi(a,true));sec.prepend(util)}
 /* butoanele autorului: apar doar in browserul in care Mihai le-a pornit din pagina lui; serverul verifica jetonul la fiecare apasare */
 var CJ='com-autor',jeton='';try{jeton=localStorage.getItem(CJ)||''}catch(e){}
 function uita(){jeton='';try{localStorage.removeItem(CJ)}catch(e){}incarca()}
@@ -45,7 +47,7 @@ var sursa=local?location.origin:API;
 addEventListener('message',function(e){if(e.origin!==sursa||e.source!==window.opener||!e.data||!/^\d{13}\.[0-9a-f]{64}$/.test(e.data.jeton))return;jeton=e.data.jeton;try{localStorage.setItem(CJ,jeton)}catch(x){}incarca()});
 if(window.opener&&/[?&]autor=1/.test(location.search))window.opener.postMessage('comentarii-gata',sursa);
 function stare(fel,x){st.className='stare '+fel;st.textContent=x}
-function incarca(){autor();return fetch(url+'?p='+encodeURIComponent(p)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+function incarca(){autor();return fetch(url+'?p='+encodeURIComponent(p)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){parere(d.articol);
   lista.replaceChildren.apply(lista,d.comentarii.map(unul));gol.hidden=d.comentarii.length>0;gol.textContent='Fii primul care lasă un comentariu.'
 }).catch(function(){gol.hidden=false;gol.textContent='Comentariile nu se pot încărca acum. Încearcă mai târziu.'})}
 function bun(){var ok=t.value.trim().length>=2;t.setAttribute('aria-invalid',!ok);er.textContent=ok?'':'Scrie un comentariu.';return ok}

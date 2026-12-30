@@ -37,3 +37,5 @@
 .vot button[aria-pressed=true] svg{fill:currentColor;fill-opacity:.35}
 @media(hover:hover){.vot button:hover{border-color:#ee8700}}
 .vot button:focus-visible{outline:3px solid #ee8700;outline-offset:2px}.vot-s:empty{display:none}
+.util{max-width:44rem;margin-bottom:2.5rem;padding:1.1rem 1.3rem;background:var(--foaie);border:1px solid var(--linie);border-radius:16px}
+.util>p{margin:0!important;font-weight:600;font-size:1.2rem}.util .vot button{min-width:88px;min-height:48px}.util .vot button span:empty{display:none}.util .vot-s{width:100%}
