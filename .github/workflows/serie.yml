@@ -26,6 +26,11 @@ jobs:
       - run: python .github/serie.py
         env:
           TOATE: ${{ github.event_name == 'workflow_dispatch' && inputs.public != 'DA' && '1' || '' }}
+      - name: Clipurile tabel 3D
+        continue-on-error: true   # seria se publica oricum
+        run: python .github/tabel3d.py
+        env:
+          TOATE: ${{ github.event_name == 'workflow_dispatch' && inputs.public != 'DA' && '1' || '' }}
       - name: Salveaza si publica
         env:
           GH_TOKEN: ${{ github.token }}
