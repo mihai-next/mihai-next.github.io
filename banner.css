@@ -73,3 +73,10 @@
 @media(min-width:52.01rem) and (max-width:85rem){.contact .placa{scale:.56}}
 @media(min-width:110rem){.contact .placa{scale:.8}}
 @media(max-width:52rem){.contact .scena{background-size:auto max(1080px,122%)}.contact .scena:after{background:linear-gradient(#021744e0 0,#02174480 24rem)}}
+/* banner mai scund pe calculator (31 dec 2026): placa se micsoreaza in aceeasi proportie; telefonul ramane neschimbat */
+@media(min-width:52.01rem){.sus .intro{min-height:clamp(430px,27vw,510px);padding-block:1.5rem}.sus .placa{left:calc(67% - var(--st));scale:.62}}
+@media(min-width:52.01rem) and (max-width:85rem){.sus .placa{left:calc(71% - var(--st));scale:.54}}
+@media(min-width:110rem){.sus .placa{left:calc(65.5% - var(--st))}}
+@media(min-width:52.01rem) and (pointer:coarse),(min-width:52.01rem) and (hover:none){.sus .scena::before{scale:.82}}
+@media(min-width:85.01rem){.sus .scena:after{background:linear-gradient(90deg,#021744 0%,#021744 calc(50% - 7rem - var(--st)),#021744e6 calc(50% - 3rem - var(--st)),#02174466 calc(50% - var(--st)),transparent calc(50% + 3rem - var(--st)))}}
+@media(min-width:130rem){.sus .intro{min-height:600px}.sus .placa{scale:.76}}

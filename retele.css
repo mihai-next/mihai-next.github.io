@@ -20,3 +20,7 @@ main>.rsus{float:left;margin:1rem 1rem 0 -8px;height:1.6em}@media(max-width:52re
 #ck button{border:0;border-radius:9px;background:#ffac40;color:#402400;font:600 1rem/1 Barlow,"Segoe UI",sans-serif;min-height:44px;padding:0 1.2rem;cursor:pointer;white-space:nowrap}
 @media(max-width:36rem){#ck{flex-direction:column;align-items:stretch}}
 @media print{.rsus,#ck{display:none!important}}
+/* 31 dec 2026: Contact, luna si limba stau in dreapta, separat de meniul din mijloc */
+@media(min-width:65.01rem){.bara .lat.lat:has(>.rsus){margin-right:1.5rem}
+.bara .lat:has(>.rsus)>nav{flex:1}.bara .lat:has(>.rsus)>nav>ul{width:100%}
+.bara nav>:first-child,.bara nav>ul>li:first-child,.bara nav>a[href$="#contact"],.bara nav>ul>li:has(>a[href$="#contact"]){margin-left:auto}.bara nav>ul{margin-left:0!important}}
