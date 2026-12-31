@@ -6,6 +6,8 @@ document.head.append(Object.assign(document.createElement("script"),{src:"distri
 if(!document.querySelector('script[src*="retele.js"]'))document.head.append(Object.assign(document.createElement("script"),{src:"/retele.js?v=3"}));
 // Butonul de accesibilitate din stanga jos.
 document.head.append(Object.assign(document.createElement("script"),{src:"/acces.js?v=1"}));
+// Randul Termeni / Cookie-uri / Confidentialitate si sageata inapoi sus.
+document.head.append(Object.assign(document.createElement("script"),{src:"/jos.js?v=1"}));
 // Contorul de vizite din josul paginilor. Numara serverul de comentarii: un om, o data pe zi.
 (function(){
 var l=/^127\./.test(location.hostname),en=document.documentElement.lang==='en';
