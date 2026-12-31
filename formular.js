@@ -19,7 +19,7 @@ f.addEventListener('submit',function(e){
   b.disabled=true;b.textContent=T.trimit;
   var ctl=new AbortController(),ceas=setTimeout(function(){ctl.abort()},20000);
   fetch('https://api.web3forms.com/submit',{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
-    access_key:CHEIE,subject:'Mesaj nou de pe mihaitech.ro',from_name:'mihaitech.ro',
+    access_key:CHEIE,subject:'Mesaj de la '+f.elements.nume.value.replace(/\s+/g,' ').trim().slice(0,60)+', mihaitech.ro',from_name:'mihaitech.ro',
     name:f.elements.nume.value.trim(),email:f.elements.email.value.trim(),message:f.elements.mesaj.value.trim(),botcheck:f.elements.botcheck.checked})})
   .then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw 0})})
   .then(function(){f.reset();stare('bine',T.bine)})
