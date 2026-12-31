@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mihaitech.ro/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ro" href="https://mihaitech.ro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mihaitech.ro/en.html"/>
   </url>
@@ -29,12 +29,16 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://mihaitech.ro/reteaua-pe-intelesul-tuturor.html</loc>
+    <loc>https://mihaitech.ro/router-cu-firewall.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://mihaitech.ro/router-cu-firewall.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://mihaitech.ro/reteaua-pe-intelesul-tuturor.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://mihaitech.ro/switch-ul-potrivit.html</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://mihaitech.ro/packet-shield.html</loc>
@@ -82,7 +86,7 @@
   </url>
   <url>
     <loc>https://mihaitech.ro/articole.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://mihaitech.ro/cont-facebook-instagram-spart.html</loc>
