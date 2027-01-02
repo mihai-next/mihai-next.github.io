@@ -21,3 +21,7 @@ fetch((l?'':'https://comentarii.mihaitech.workers.dev')+'/api/vizite',{method:'P
 }).catch(function(){})})();
 /* anul curent in subsol */
 (function(){function a(){var p=document.querySelector('.legal p'),y=new Date().getFullYear();if(p&&y>2026)p.textContent=p.textContent.replace(/© 2026(?! –)/,'© 2026 – '+y)}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',a):a()})();
+// "Pentru angajatori" in meniul paginilor romanesti, si pe cele programate. Prima pagina il are scris in ea.
+(function(){var n=document.querySelector('.bara nav[aria-label="Meniu"]');if(!n||document.documentElement.lang!=='ro'||n.querySelector('a[href$="angajatori.html"]'))return;
+var y=[].filter.call(n.children,function(e){var s=e.querySelector('summary');return s&&s.textContent.trim()==='YouTube'})[0];if(!y)return;
+var a=document.createElement('a');a.className='opt';a.href='/angajatori.html';a.textContent='Pentru angajatori';if(location.pathname==='/angajatori.html')a.setAttribute('aria-current','page');n.insertBefore(a,y)})();
